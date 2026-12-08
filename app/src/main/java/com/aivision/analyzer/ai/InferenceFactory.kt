@@ -118,6 +118,8 @@ class InferenceFactory(private val context: Context, private val registry: Model
         private fun options(nnapi: Boolean): OrtSession.SessionOptions = OrtSession.SessionOptions().apply {
             setIntraOpNumThreads(Runtime.getRuntime().availableProcessors().coerceIn(1, 4))
             setOptimizationLevel(OrtSession.SessionOptions.OptLevel.ALL_OPT)
+            // The detector and pose models take turns; threads that busy-wait would slow each other and heat the phone.
+            addConfigEntry("session.intra_op.allow_spinning", "0")
             if (nnapi) addNnapi()
         }
 
