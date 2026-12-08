@@ -39,6 +39,7 @@ import org.junit.Test
 import org.junit.runner.RunWith
 import org.junit.runners.MethodSorters
 import java.io.File
+import java.util.regex.Pattern
 
 /**
  * Drives the real app on a device: real video decoding, real model inference, real database, real export.
@@ -92,17 +93,18 @@ class EndToEndTest {
         find(By.text(text)).click()
     }
 
-    /** Scrolls the current screen until [text] is visible. */
-    private fun scrollTo(text: String): UiObject2 {
-        repeat(12) {
-            device.findObject(By.text(text))?.let { return it }
-            val area = device.findObject(By.scrollable(true)) ?: return find(By.text(text))
-            area.setGestureMargin(device.displayWidth / 8)
-            area.scroll(Direction.DOWN, 0.6f)
+    /** Swipes the current screen upwards until the wanted element is visible. */
+    private fun scrollTo(selector: BySelector): UiObject2 {
+        repeat(14) {
+            device.findObject(selector)?.let { return it }
+            val x = device.displayWidth / 2
+            device.swipe(x, device.displayHeight * 3 / 4, x, device.displayHeight * 2 / 5, 40)
             device.waitForIdle()
         }
-        return find(By.text(text))
+        return find(selector)
     }
+
+    private fun scrollTo(text: String) = scrollTo(By.text(text))
 
     private fun importVideo(): Long = runBlocking {
         val source = File(context.cacheDir, "walking.mp4")
@@ -194,9 +196,9 @@ class EndToEndTest {
                 scrollTo(tab).click()
                 screenshot("07-tab-$tab")
             }
-            for (format in listOf("PDF", "CSV", "Excel (XLSX)")) {
+            for ((format, extension) in listOf("PDF" to "pdf", "CSV" to "csv", "Excel (XLSX)" to "xlsx")) {
                 scrollTo(format).click()
-                find(By.textStartsWith("Created "), 60_000)
+                scrollTo(By.text(Pattern.compile("Created .*\\.$extension")))
             }
             screenshot("08-report-created")
             device.pressBack()
@@ -290,17 +292,23 @@ class EndToEndTest {
             screenshot("14-reports")
             device.pressBack()
 
-            tap("Live Camera Detection")
-            // The picture updates constantly, so give it time instead of waiting for an idle screen.
-            SystemClock.sleep(15_000)
-            screenshot("15-live")
-            tap("Record")
-            tap("Start recording")
-            SystemClock.sleep(4_000)
-            screenshot("16-recording")
-            tap("Stop and analyse")
-            find(By.text("Analysis settings"), 30_000)
-            screenshot("17-recorded")
+            // The camera of the Android 9 emulator image crashes the emulator itself ("Unknown format: 0x18"),
+            // so the camera is only exercised on newer images.
+            if (Build.VERSION.SDK_INT >= 29) camera()
         }
+    }
+
+    private fun camera() {
+        tap("Live Camera Detection")
+        // The picture updates constantly, so give it time instead of waiting for an idle screen.
+        SystemClock.sleep(15_000)
+        screenshot("15-live")
+        tap("Record")
+        tap("Start recording")
+        SystemClock.sleep(4_000)
+        screenshot("16-recording")
+        tap("Stop and analyse")
+        find(By.text("Analysis settings"), 30_000)
+        screenshot("17-recorded")
     }
 }

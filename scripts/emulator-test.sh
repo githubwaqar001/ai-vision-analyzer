@@ -33,31 +33,57 @@ adb logcat -c
 adb shell am start -W -n "$PKG/.MainActivity"
 sleep 8
 
+dump() {
+  adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1
+  adb shell cat /sdcard/ui.xml | tr '>' '\n'
+}
+
 tap_text() {
   for _ in 1 2 3 4 5; do
-    adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1
-    point=$(adb shell cat /sdcard/ui.xml | tr '>' '\n' | grep -F "text=\"$1\"" | head -1 |
+    point=$(dump | grep -F "text=\"$1\"" | head -1 |
       sed -n 's/.*bounds="\[\([0-9]*\),\([0-9]*\)\]\[\([0-9]*\),\([0-9]*\)\]".*/\1 \2 \3 \4/p')
     if [ -n "$point" ]; then
       read -r x1 y1 x2 y2 <<< "$point"
       adb shell input tap $(((x1 + x2) / 2)) $(((y1 + y2) / 2))
       return 0
     fi
+    adb shell input swipe 540 1600 540 1000 400
     sleep 3
   done
   echo "release smoke test: '$1' not found" | tee -a "$OUT/release.txt"
   return 1
 }
 
-tap_text "Live Camera Detection" || status=1
-sleep 30
-adb exec-out screencap -p > "$OUT/18-release-live.png"
+# Model benchmark: real ONNX Runtime inference in the shrunk build.
+tap_text "AI Model Settings" || status=1
+sleep 3
+tap_text "Benchmark" || status=1
+sleep 25
+result=$(dump | grep -o 'text="CPU [0-9]* ms/frame[^"]*"' | head -1)
+if [ -n "$result" ]; then
+  echo "benchmark: $result" >> "$OUT/release.txt"
+else
+  echo "release smoke test: benchmark produced no result" >> "$OUT/release.txt"; status=1
+fi
+adb exec-out screencap -p > "$OUT/18-release-models.png"
+adb shell input keyevent 4
+sleep 3
+
+# Live camera (not on the Android 9 image, whose emulated camera crashes the emulator).
+sdk=$(adb shell getprop ro.build.version.sdk | tr -d '\r')
+if [ "$sdk" -ge 29 ]; then
+  tap_text "Live Camera Detection" || status=1
+  sleep 30
+  adb exec-out screencap -p > "$OUT/19-release-live.png"
+fi
 adb logcat -d -v time > "$OUT/logcat-release-full.txt"
 grep -E "LiveDetection|AndroidRuntime|FATAL| E " "$OUT/logcat-release-full.txt" | tail -200 > "$OUT/logcat-release.txt"
-if grep -q "First live frame processed" "$OUT/logcat-release.txt"; then
-  grep "First live frame processed" "$OUT/logcat-release.txt" >> "$OUT/release.txt"
-else
-  echo "release smoke test: live detection produced no frame" >> "$OUT/release.txt"; status=1
+if [ "$sdk" -ge 29 ]; then
+  if grep -q "First live frame processed" "$OUT/logcat-release.txt"; then
+    grep "First live frame processed" "$OUT/logcat-release.txt" >> "$OUT/release.txt"
+  else
+    echo "release smoke test: live detection produced no frame" >> "$OUT/release.txt"; status=1
+  fi
 fi
 if grep -q "FATAL EXCEPTION" "$OUT/logcat-release-full.txt"; then
   echo "release smoke test: crash" >> "$OUT/release.txt"; status=1
