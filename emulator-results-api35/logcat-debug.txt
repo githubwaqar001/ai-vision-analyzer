@@ -1,0 +1,600 @@
+12-08 19:46:07.936 I/E2E     ( 2534): screenshot 13-settings
+12-08 19:46:08.835 D/ActivityManager(  556): freezing 4694 com.aivision.analyzer.test
+12-08 19:46:09.790 I/E2E     ( 2534): tap Reports
+12-08 19:46:09.795 W/UiObject2( 2534): Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@2cf9e; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(728, 1203 - 865, 1258); boundsInWindow: Rect(728, 1203 - 865, 1258); packageName: com.aivision.analyzer; className: android.widget.TextView; text: Reports; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]; isTextSelectable: false
+12-08 19:46:09.858 I/E2E     ( 2534): screenshot 14-reports
+12-08 19:46:11.708 I/E2E     ( 2534): tap Live Camera Detection
+12-08 19:46:11.713 W/UiObject2( 2534): Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@2dd6c; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(89, 851 - 478, 906); boundsInWindow: Rect(89, 851 - 478, 906); packageName: com.aivision.analyzer; className: android.widget.TextView; text: Live Camera Detection; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]; isTextSelectable: false
+12-08 19:46:11.909 E/CameraValidator( 2534): Camera LensFacing verification failed, existing cameras: [Camera@16e9291[id=1]]
+12-08 19:46:12.419 E/CameraValidator( 2534): Camera LensFacing verification failed, existing cameras: [Camera@cebbfc[id=1]]
+12-08 19:46:12.925 E/CameraValidator( 2534): Camera LensFacing verification failed, existing cameras: [Camera@a108e94[id=1]]
+12-08 19:46:13.430 E/CameraValidator( 2534): Camera LensFacing verification failed, existing cameras: [Camera@7371c2c[id=1]]
+12-08 19:46:13.935 E/CameraValidator( 2534): Camera LensFacing verification failed, existing cameras: [Camera@b1c7756[id=1]]
+12-08 19:46:14.440 E/CameraValidator( 2534): Camera LensFacing verification failed, existing cameras: [Camera@ec6c6cf[id=1]]
+12-08 19:46:14.945 E/CameraValidator( 2534): Camera LensFacing verification failed, existing cameras: [Camera@c3ee6f4[id=1]]
+12-08 19:46:15.449 E/CameraValidator( 2534): Camera LensFacing verification failed, existing cameras: [Camera@17aabde[id=1]]
+12-08 19:46:15.954 E/CameraValidator( 2534): Camera LensFacing verification failed, existing cameras: [Camera@4e3f524[id=1]]
+12-08 19:46:16.459 E/CameraValidator( 2534): Camera LensFacing verification failed, existing cameras: [Camera@d1ec4bc[id=1]]
+12-08 19:46:16.964 E/CameraValidator( 2534): Camera LensFacing verification failed, existing cameras: [Camera@5c0ef54[id=1]]
+12-08 19:46:17.469 E/CameraValidator( 2534): Camera LensFacing verification failed, existing cameras: [Camera@2fad4ec[id=1]]
+12-08 19:46:17.469 E/CameraX ( 2534): The device might underreport the amount of the cameras. Finish the initialize task since we are already reaching the maximum number of retries.
+12-08 19:46:17.501 I/CameraService(  489): CameraService::connect call (PID 2534 "com.aivision.analyzer", camera ID 1) and Camera API version 2
+12-08 19:46:17.506 I/Camera2ClientBase(  489): Camera 1: Opened. Client: com.aivision.analyzer (PID 2534, UID 10209)
+12-08 19:46:17.570 E/EmulatedRequestProcessor(  372): onEvent: unexpected event received type: 33
+12-08 19:46:17.570 E/EmulatedRequestProcessor(  372): onEvent: unexpected event received type: 33
+12-08 19:46:17.570 E/EmulatedRequestProcessor(  372): onEvent: unexpected event received type: 33
+12-08 19:46:17.585 E/GCH_AidlCameraDeviceSession(  372): RegisterThermalChangedCallback: thermal was not initialized.
+12-08 19:46:17.829 E/SELinux (    0): avc:  denied  { find } for pid=372 uid=1000 name=android.hardware.thermal.IThermal/default scontext=u:r:hal_camera_default:s0 tcontext=u:object_r:hal_thermal_service:s0 tclass=service_manager permissive=0
+12-08 19:46:17.694 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:17.694 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:17.694 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:17.728 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:17.813 D/nativeloader( 2534): Load /data/app/~~2ZyDwLZqqq9z86SDOF_ZcQ==/com.aivision.analyzer-U9N7H19PQUCNM83m59OP7A==/lib/x86_64/libimage_processing_util_jni.so using ns clns-7 from class loader (caller=/data/app/~~2ZyDwLZqqq9z86SDOF_ZcQ==/com.aivision.analyzer-U9N7H19PQUCNM83m59OP7A==/base.apk): ok
+12-08 19:46:17.817 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:17.866 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:17.971 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:18.108 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:18.202 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:18.259 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:18.327 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:18.408 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:18.500 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:18.536 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:18.569 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:18.616 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:18.650 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:18.686 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:18.760 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:18.804 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:18.827 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:18.860 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:18.866 I/LiveDetection( 2534): First live frame processed in 857 ms
+12-08 19:46:18.894 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:18.930 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:18.985 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:19.004 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:19.039 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:19.084 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:19.118 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:19.151 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:19.201 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:19.251 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:19.297 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:19.330 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:19.367 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:19.402 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:19.431 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:19.464 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:19.500 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:19.578 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:19.589 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:19.619 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:19.655 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:19.693 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:19.753 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:19.787 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:19.832 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:19.867 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:19.902 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:19.942 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:19.977 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:20.015 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:20.066 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:20.099 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:20.146 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:20.180 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:20.219 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:20.284 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:20.296 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:20.330 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:20.363 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:20.415 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:20.448 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:20.489 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:20.515 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:20.551 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:20.586 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:20.621 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:20.683 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:20.720 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:20.754 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:20.794 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:20.831 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:20.861 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:20.895 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:20.933 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:20.987 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:21.036 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:21.069 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:21.112 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:21.157 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:21.215 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:21.252 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:21.292 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:21.325 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:21.353 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:21.391 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:21.491 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:21.511 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:21.553 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:21.579 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:21.622 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:21.677 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:21.711 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:21.747 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:21.798 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:21.836 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:21.871 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:21.905 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:21.948 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:21.982 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:22.017 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:22.051 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:22.086 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:22.121 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:22.166 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:22.216 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:22.255 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:22.292 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:22.336 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:22.379 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:22.412 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:22.458 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:22.509 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:22.535 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:22.577 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:22.622 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:22.657 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:22.691 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:22.726 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:22.760 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:22.805 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:22.839 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:22.880 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:22.916 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:22.950 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:23.005 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:23.042 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:23.090 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:23.109 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:23.152 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:23.191 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:23.225 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:23.259 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:23.294 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:23.326 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:23.359 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:23.395 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:23.430 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:23.463 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:23.498 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:23.534 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:23.590 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:23.624 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:23.658 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:23.703 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:23.756 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:23.803 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:23.847 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:23.885 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:23.925 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:23.961 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:23.998 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:24.039 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:24.077 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:24.111 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:24.152 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:24.199 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:24.231 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:24.275 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:24.304 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:24.364 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:24.399 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:24.441 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:24.475 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:24.510 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:24.551 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:24.578 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:24.615 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:24.650 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:24.691 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:24.747 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:24.774 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:24.817 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:24.853 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:24.896 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:24.935 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:24.981 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:25.014 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:25.051 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:25.097 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:25.133 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:25.170 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:25.212 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:25.259 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:25.299 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:25.326 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:25.369 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:25.403 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:25.451 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:25.485 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:25.519 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:25.553 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:25.590 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:25.626 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:25.667 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:25.704 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:25.750 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:25.784 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:25.820 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:25.853 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:25.895 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:25.928 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:25.961 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:25.996 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:26.037 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:26.082 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:26.108 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:26.144 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:26.180 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:26.214 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:26.253 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:26.289 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:26.331 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:26.365 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:26.390 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:26.425 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:26.459 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:26.495 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:26.528 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:26.566 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:26.603 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:26.632 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:26.669 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:26.701 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:26.748 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:26.772 I/E2E     ( 2534): screenshot 15-live
+12-08 19:46:26.782 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:26.832 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:26.888 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:26.899 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:26.932 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:26.976 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:27.001 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:27.047 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:27.108 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:27.141 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:27.179 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:27.208 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:27.248 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:27.287 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:27.321 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:27.372 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:27.414 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:27.448 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:27.499 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:27.535 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:27.581 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:27.603 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:27.637 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:27.668 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:27.702 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:27.756 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:27.793 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:27.823 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:27.857 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:27.870 I/E2E     ( 2534): tap Record
+12-08 19:46:27.902 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:27.925 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:27.973 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:28.006 W/UiObject2( 2534): Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@2e434; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(431, 351 - 554, 406); boundsInWindow: Rect(431, 351 - 554, 406); packageName: com.aivision.analyzer; className: android.widget.TextView; text: Record; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]; isTextSelectable: false
+12-08 19:46:28.010 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:28.045 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:28.061 I/E2E     ( 2534): tap Start recording
+12-08 19:46:28.082 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:28.120 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:28.154 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:28.200 I/vision.analyzer( 2534): Compiler allocated 4300KB to compile void com.aivision.analyzer.ui.CameraScreenKt.Recorder(androidx.navigation.NavHostController, kotlin.jvm.functions.Function1, androidx.compose.runtime.Composer, int)
+12-08 19:46:28.221 E/CapabilitiesByQuality( 2534): No supported EncoderProfiles
+12-08 19:46:28.230 E/CapabilitiesByQuality( 2534): No supported EncoderProfiles
+12-08 19:46:28.235 E/CapabilitiesByQuality( 2534): No supported EncoderProfiles
+12-08 19:46:28.256 E/CapabilitiesByQuality( 2534): No supported EncoderProfiles
+12-08 19:46:28.378 I/CameraService(  489): CameraService::connect call (PID 2534 "com.aivision.analyzer", camera ID 1) and Camera API version 2
+12-08 19:46:28.378 I/Camera2ClientBase(  489): Camera 1: Opened. Client: com.aivision.analyzer (PID 2534, UID 10209)
+12-08 19:46:28.396 E/EmulatedRequestProcessor(  372): onEvent: unexpected event received type: 33
+12-08 19:46:28.396 E/EmulatedRequestProcessor(  372): onEvent: unexpected event received type: 33
+12-08 19:46:28.396 E/EmulatedRequestProcessor(  372): onEvent: unexpected event received type: 33
+12-08 19:46:28.412 E/GCH_AidlCameraDeviceSession(  372): RegisterThermalChangedCallback: thermal was not initialized.
+12-08 19:46:28.650 E/SELinux (    0): avc:  denied  { find } for pid=372 uid=1000 name=android.hardware.thermal.IThermal/default scontext=u:r:hal_camera_default:s0 tcontext=u:object_r:hal_thermal_service:s0 tclass=service_manager permissive=0
+12-08 19:46:28.484 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:28.484 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:28.484 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:28.518 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:28.557 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:28.655 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:28.689 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:28.744 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:28.800 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:28.857 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:28.917 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:28.932 W/UiObject2( 2534): Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@2ec70; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(411, 2148 - 670, 2203); boundsInWindow: Rect(411, 2148 - 670, 2203); packageName: com.aivision.analyzer; className: android.widget.TextView; text: Start recording; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]; isTextSelectable: false
+12-08 19:46:29.026 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:29.028 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:29.088 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:29.102 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:29.134 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:29.168 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:29.242 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:29.274 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:29.307 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:29.341 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:29.374 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:29.411 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:29.440 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:29.480 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:29.511 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:29.557 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:29.582 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:29.632 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:29.659 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:29.695 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:29.765 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:29.803 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:29.836 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:29.882 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:29.928 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:29.962 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:29.981 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:30.015 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:30.075 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:30.117 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:30.152 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:30.189 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:30.220 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:30.281 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:30.313 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:30.381 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:30.417 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:30.462 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:30.538 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:30.572 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:30.610 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:30.699 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:30.739 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:30.783 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:30.847 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:30.893 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:30.932 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:30.996 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:31.014 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:31.047 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:31.131 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:31.168 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:31.209 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:31.249 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:31.276 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:31.334 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:31.371 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:31.406 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:31.447 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:31.479 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:31.512 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:31.560 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:31.626 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:31.665 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:31.698 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:31.730 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:31.766 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:31.800 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:31.850 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:31.891 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:31.907 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:31.940 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:31.985 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:32.074 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:32.108 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:32.146 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:32.188 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:32.222 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:32.284 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:32.327 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:32.360 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:32.411 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:32.443 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:32.479 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:32.564 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:32.595 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:32.658 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:32.681 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:32.716 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:32.769 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:32.802 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:32.843 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:32.882 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:32.932 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:32.966 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:33.041 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:33.075 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:33.092 I/E2E     ( 2534): screenshot 16-recording
+12-08 19:46:33.108 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:33.165 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:33.199 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:33.281 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:33.314 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:33.348 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:33.381 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:33.417 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:33.457 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:33.491 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:33.524 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:33.559 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:33.594 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:33.627 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:33.679 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:33.715 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:33.750 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:33.807 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:33.842 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:33.873 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:33.914 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:33.980 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:34.024 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:34.056 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:34.097 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:34.130 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:34.165 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:34.225 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:34.282 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:34.318 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:34.362 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:34.399 I/E2E     ( 2534): tap Stop and analyse
+12-08 19:46:34.404 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:34.426 W/UiObject2( 2534): Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@2ed68; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(655, 2148 - 949, 2203); boundsInWindow: Rect(655, 2148 - 949, 2203); packageName: com.aivision.analyzer; className: android.widget.TextView; text: Stop and analyse; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]; isTextSelectable: false
+12-08 19:46:34.454 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:34.491 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:34.525 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:34.577 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:34.610 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:34.651 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:34.691 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:34.730 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:34.775 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:34.844 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:34.879 E/MPEG4Writer( 2534): Stop() called but track is not started or stopped
+12-08 19:46:34.906 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:34.953 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:34.992 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:35.037 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:35.131 E/EmulatedRequestProcessor(  372): ApplyOverrideZoom: awbRegions needs to be specified for overriding zoom
+12-08 19:46:35.198 E/BufferQueueProducer( 2534): [SurfaceView[com.aivision.analyzer/com.aivision.analyzer.MainActivity]#7(BLAST Consumer)7](id:9e600000012,api:4,p:489,c:2534) queueBuffer: BufferQueue has been abandoned
+12-08 19:46:35.198 E/Surface (  489): queueBuffer: error queuing buffer, -19
+12-08 19:46:35.198 E/Camera3-OutputStream(  489): returnBufferCheckedLocked: Stream 0: Error queueing buffer to native window: No such device (-19)
+12-08 19:46:35.232 E/BufferQueueProducer( 2534): [SurfaceView[com.aivision.analyzer/com.aivision.analyzer.MainActivity]#7(BLAST Consumer)7](id:9e600000012,api:4,p:489,c:2534) cancelBuffer: BufferQueue has been abandoned
+12-08 19:46:35.240 E/BufferQueueProducer( 2534): [SurfaceView[com.aivision.analyzer/com.aivision.analyzer.MainActivity]#7(BLAST Consumer)7](id:9e600000012,api:4,p:489,c:2534) cancelBuffer: BufferQueue has been abandoned
+12-08 19:46:35.247 E/BufferQueueProducer( 2534): [SurfaceView[com.aivision.analyzer/com.aivision.analyzer.MainActivity]#7(BLAST Consumer)7](id:9e600000012,api:4,p:489,c:2534) cancelBuffer: BufferQueue has been abandoned
+12-08 19:46:35.255 E/BufferQueueProducer( 2534): [SurfaceView[com.aivision.analyzer/com.aivision.analyzer.MainActivity]#7(BLAST Consumer)7](id:9e600000012,api:4,p:489,c:2534) cancelBuffer: BufferQueue has been abandoned
+12-08 19:46:35.812 I/E2E     ( 2534): screenshot 17-recorded
+12-08 19:46:36.575 I/Camera2ClientBase(  489): ~Camera2ClientBase: Client object's dtor for Camera Id 1 completed. Client was: com.aivision.analyzer (PID 2534, UID 10209)
+12-08 19:46:36.576 I/Camera2ClientBase(  489): ~Camera2ClientBase: Client object's dtor for Camera Id 1 completed. Client was: com.aivision.analyzer (PID 2534, UID 10209)
+12-08 19:46:36.632 V/SplashScreenExceptionList(  556): SplashScreen checking exception for package com.aivision.analyzer.test (target sdk:35) -> false
+12-08 19:46:36.646 I/ActivityTaskManager(  556): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=com.aivision.analyzer.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} with LAUNCH_MULTIPLE from uid 10209 (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+12-08 19:46:36.647 D/LifecycleMonitor( 2534): Lifecycle status change: com.aivision.analyzer.MainActivity@e1dc6dd in: PAUSED
+12-08 19:46:36.647 V/ActivityScenario( 2534): Update currentActivityStage to PAUSED, currentActivity=com.aivision.analyzer.MainActivity@e1dc6dd
+12-08 19:46:36.654 D/ActivityManager(  556): sync unfroze 4694 com.aivision.analyzer.test for 1
+12-08 19:46:36.661 I/TopTaskTracker( 1210): onTaskMovedToFront: (moved taskInfo to front) taskId=13, baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=com.aivision.analyzer.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity }
+12-08 19:46:36.672 V/WindowManagerShell(  910): Transition requested (#27): android.os.BinderProxy@fd4821 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=13 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=com.aivision.analyzer.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity } baseActivity=ComponentInfo{com.aivision.analyzer.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} topActivity=ComponentInfo{com.aivision.analyzer.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} origActivity=null realActivity=ComponentInfo{com.aivision.analyzer.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} numActivities=1 lastActiveTime=180399 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@257f446} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 136 - 0, 0) topActivityInfo=ActivityInfo{48607 androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= falseisLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false topActivityEligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=1080 topActivityLetterboxHeight=2340 isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false cameraCompatTaskInfo=CameraCompatTaskInfo { cameraCompatControlState=hidden freeformCameraCompatMode=inactive}}}, pipTask = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 27 }
+12-08 19:46:36.689 D/CoreBackPreview(  556): Window{766a21 u0 Splash Screen com.aivision.analyzer.test}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@2ca6d34, mPriority=0, mIsAnimationCallback=false}
+12-08 19:46:36.768 W/ndroid.settings( 1079): ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~2ZyDwLZqqq9z86SDOF_ZcQ==/com.aivision.analyzer-U9N7H19PQUCNM83m59OP7A==/base.apk' with 1 weak references
+12-08 19:46:36.770 V/WindowManager(  556): Sent Transition (#27) createdAt=12-08 19:46:36.630 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=13 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=com.aivision.analyzer.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity } baseActivity=ComponentInfo{com.aivision.analyzer.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} topActivity=ComponentInfo{com.aivision.analyzer.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} origActivity=null realActivity=ComponentInfo{com.aivision.analyzer.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} numActivities=1 lastActiveTime=180399 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{bedf4f6 Task{8dcb322 #13 type=standard A=10210:com.aivision.analyzer.test}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 136 - 0, 0) topActivityInfo=ActivityInfo{13870f7 androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= falseisLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false topActivityEligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=1080 topActivityLetterboxHeight=2340 isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false cameraCompatTaskInfo=CameraCompatTaskInfo { cameraCompatControlState=hidden freeformCameraCompatMode=inactive}}}, pipTask = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 27 }
+12-08 19:46:36.774 V/WindowManager(  556):         {WCT{RemoteToken{bedf4f6 Task{8dcb322 #13 type=standard A=10210:com.aivision.analyzer.test}}} m=OPEN f=NONE leash=Surface(name=Task=13)/@0x3a2ecc sb=Rect(0, 0 - 1080, 2340) eb=Rect(0, 0 - 1080, 2340) d=0 taskParent=-1},
+12-08 19:46:36.774 V/WindowManager(  556):         {WCT{RemoteToken{3669e4 Task{f0d64ab #12 type=standard A=10209:com.aivision.analyzer}}} m=TO_BACK f=NONE leash=Surface(name=Task=12)/@0x2230f76 sb=Rect(0, 0 - 1080, 2340) eb=Rect(0, 0 - 1080, 2340) d=0 taskParent=-1}
+12-08 19:46:36.784 D/CoreBackPreview(  556): Window{ab98da3 u0 com.aivision.analyzer.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@f7c6a82, mPriority=0, mIsAnimationCallback=false}
+12-08 19:46:36.961 E/A       ( 1565): onError
+12-08 19:46:36.961 E/A       ( 1565): com.google.android.apps.gsa.shared.speech.b.l: errorCode: 65561, engine: 2
+12-08 19:46:36.961 E/A       ( 1565): 	at com.google.android.apps.gsa.staticplugins.bp.a.f.a(PG:23)
+12-08 19:46:36.961 E/A       ( 1565): 	at com.google.android.apps.gsa.s3.o.hi(PG:13)
+12-08 19:46:36.961 E/A       ( 1565): 	at com.google.ci.g.a.f.e(PG:9)
+12-08 19:46:36.961 E/A       ( 1565): 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:162)
+12-08 19:46:36.961 E/A       ( 1565): 	at com.google.android.apps.gsa.speech.k.a.g.iO(PG:26)
+12-08 19:46:36.961 E/A       ( 1565): 	at com.google.android.apps.gsa.s3.p.c(PG:102)
+12-08 19:46:36.961 E/A       ( 1565): 	at com.google.android.apps.gsa.s3.q.run(PG:1)
+12-08 19:46:36.961 E/A       ( 1565): 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-08 19:46:36.961 E/A       ( 1565): 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-08 19:46:36.961 E/A       ( 1565): 	at com.google.android.apps.gsa.shared.util.c.a.e.run(PG:12)
+12-08 19:46:36.961 E/A       ( 1565): 	at com.google.android.apps.gsa.shared.util.c.a.bg.run(PG:3)
+12-08 19:46:36.961 E/A       ( 1565): 	at com.google.android.apps.gsa.shared.util.c.a.bg.run(PG:3)
+12-08 19:46:36.961 E/A       ( 1565): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-08 19:46:36.961 E/A       ( 1565): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-08 19:46:36.961 E/A       ( 1565): 	at java.lang.Thread.run(Thread.java:1012)
+12-08 19:46:36.961 E/A       ( 1565): 	at com.google.android.apps.gsa.shared.util.c.a.l.run(PG:42)
+12-08 19:46:36.961 E/A       ( 1565): Caused by: com.google.android.apps.gsa.shared.speech.b.n: errorCode: 65586, engine: 2
+12-08 19:46:36.961 E/A       ( 1565): 	at com.google.android.apps.gsa.s3.o.hi(PG:6)
+12-08 19:46:36.961 E/A       ( 1565): 	... 14 more
+12-08 19:46:36.961 E/A       ( 1565): Caused by: com.google.android.apps.gsa.shared.speech.b.j: errorCode: 401, engine: 2
+12-08 19:46:36.961 E/A       ( 1565): 	at com.google.android.apps.gsa.assistant.shared.n.i.b(PG:30)
+12-08 19:46:36.961 E/A       ( 1565): 	at com.google.android.apps.gsa.s3.producers.j.hs(PG:11)
+12-08 19:46:36.961 E/A       ( 1565): 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:135)
+12-08 19:46:36.961 E/A       ( 1565): 	... 12 more
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): Exception in upload method
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): com.google.android.apps.gsa.shared.n.d: Error code: 262182
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.android.apps.gsa.shared.w.bg.d(PG:41)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.android.libraries.gsa.c.a.am.d(PG:10)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.android.libraries.gsa.c.a.bl.b(PG:39)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.android.libraries.gsa.c.a.e.a(PG:18)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.android.libraries.gsa.c.a.a.run(PG:13)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.common.util.concurrent.be.execute(PG:1)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.common.util.concurrent.d.i(PG:1)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.common.util.concurrent.d.l(PG:95)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.common.util.concurrent.d.cancel(PG:52)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.common.util.concurrent.d.m(PG:17)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.common.util.concurrent.j.fC(PG:3)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.common.util.concurrent.d.l(PG:30)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.common.util.concurrent.d.cancel(PG:52)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.common.util.concurrent.d.m(PG:17)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.common.util.concurrent.j.fC(PG:3)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.common.util.concurrent.d.l(PG:30)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.common.util.concurrent.d.cancel(PG:52)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.common.util.concurrent.d.m(PG:17)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.common.util.concurrent.j.fC(PG:3)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.common.util.concurrent.d.l(PG:30)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.common.util.concurrent.d.cancel(PG:52)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.common.util.concurrent.d.m(PG:17)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.common.util.concurrent.j.fC(PG:3)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.common.util.concurrent.d.l(PG:30)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.common.util.concurrent.d.cancel(PG:52)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.common.util.concurrent.d.m(PG:17)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.common.util.concurrent.c.fC(PG:3)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.common.util.concurrent.d.l(PG:30)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.common.util.concurrent.d.cancel(PG:52)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.common.util.concurrent.bt.cancel(PG:5)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.common.util.concurrent.d.cancel(PG:84)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.android.apps.gsa.staticplugins.an.b.a.run(PG:18)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.common.util.concurrent.be.execute(PG:1)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.common.util.concurrent.d.i(PG:1)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.common.util.concurrent.d.l(PG:95)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.common.util.concurrent.d.cancel(PG:52)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.common.util.concurrent.d.m(PG:17)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.common.util.concurrent.j.fC(PG:3)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.common.util.concurrent.d.l(PG:30)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.common.util.concurrent.d.cancel(PG:52)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.android.apps.gsa.shared.util.c.ai.fC(PG:13)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.common.util.concurrent.d.l(PG:30)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.common.util.concurrent.d.cancel(PG:52)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.common.util.concurrent.d.m(PG:17)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.common.util.concurrent.c.fC(PG:3)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.common.util.concurrent.d.l(PG:30)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.common.util.concurrent.d.cancel(PG:52)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.android.apps.gsa.s3.p.a(PG:9)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.android.apps.gsa.s3.s.a(PG:7)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.android.apps.gsa.staticplugins.bp.a.d.e(PG:7)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.android.apps.gsa.staticplugins.bp.a.d.c(PG:35)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.android.apps.gsa.staticplugins.bp.a.f.a(PG:37)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.android.apps.gsa.s3.o.hi(PG:13)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.ci.g.a.f.e(PG:9)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:162)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.android.apps.gsa.speech.k.a.g.iO(PG:26)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.android.apps.gsa.s3.p.c(PG:102)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.android.apps.gsa.s3.q.run(PG:1)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.android.apps.gsa.shared.util.c.a.e.run(PG:12)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.android.apps.gsa.shared.util.c.a.bg.run(PG:3)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.android.apps.gsa.shared.util.c.a.bg.run(PG:3)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at java.lang.Thread.run(Thread.java:1012)
+12-08 19:46:36.965 E/cr_CronetUrlRequestContext( 1565): 	at com.google.android.apps.gsa.shared.util.c.a.l.run(PG:42)
+12-08 19:46:36.976 V/WindowManagerShell(  910): Transition requested (#28): android.os.BinderProxy@a45c8e8 TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=13 displayId=0 isRunning=false baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=com.aivision.analyzer.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{com.aivision.analyzer.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} numActivities=0 lastActiveTime=180406 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@e5d6b01} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= falseisLetterboxEducationEnabled= false isLetterboxDoubleTapEnabled= false topActivityEligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false cameraCompatTaskInfo=CameraCompatTaskInfo { cameraCompatControlState=hidden freeformCameraCompatMode=inactive}}}, pipTask = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 28 }
+12-08 19:46:37.000 D/LifecycleMonitor( 2534): Lifecycle status change: com.aivision.analyzer.MainActivity@e1dc6dd in: STOPPED
+12-08 19:46:37.003 V/ActivityScenario( 2534): Update currentActivityStage to STOPPED, currentActivity=com.aivision.analyzer.MainActivity@e1dc6dd
+12-08 19:46:37.007 D/LifecycleMonitor( 2534): Lifecycle status change: com.aivision.analyzer.MainActivity@e1dc6dd in: DESTROYED
+12-08 19:46:37.013 D/CoreBackPreview(  556): Window{b6abb4 u0 com.aivision.analyzer/com.aivision.analyzer.MainActivity}: Setting back callback null
+12-08 19:46:37.047 W/InputManager-JNI(  556): Input channel object 'b6abb4 com.aivision.analyzer/com.aivision.analyzer.MainActivity (client)' was disposed without first being removed with the input manager!
+12-08 19:46:37.050 I/TestRunner( 2534): finished: c_cameraRecordingAndOtherScreens(com.aivision.analyzer.EndToEndTest)
+12-08 19:46:37.062 I/TestRunner( 2534): run finished: 3 tests, 0 failed, 0 ignored
+12-08 19:46:37.146 V/WindowManager(  556): Sent Transition (#28) createdAt=12-08 19:46:36.975 via request=TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=13 displayId=0 isRunning=false baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=com.aivision.analyzer.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{com.aivision.analyzer.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} numActivities=0 lastActiveTime=180406 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{bedf4f6 Task{8dcb322 #13 type=standard A=10210:com.aivision.analyzer.test}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= falseisLetterboxEducationEnabled= false isLetterboxDoubleTapEnabled= false topActivityEligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false cameraCompatTaskInfo=CameraCompatTaskInfo { cameraCompatControlState=hidden freeformCameraCompatMode=inactive}}}, pipTask = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 28 }
+12-08 19:46:37.146 V/WindowManager(  556):         {WCT{RemoteToken{bedf4f6 Task{8dcb322 #13 type=standard A=10210:com.aivision.analyzer.test}}} m=CLOSE f=NONE leash=Surface(name=Task=13)/@0x3a2ecc sb=Rect(0, 0 - 1080, 2340) eb=Rect(0, 0 - 1080, 2340) d=0 taskParent=-1},
+12-08 19:46:37.216 I/ActivityManager(  556): Force stopping com.aivision.analyzer appid=10209 user=0: finished inst
+12-08 19:46:37.231 I/AndroidRuntime( 2500): VM exiting with result code 0.
+12-08 19:46:37.243 E/ActivityManager(  556): Unable to freeze binder for 2534: -11
+12-08 19:46:37.243 I/ActivityManager(  556): Killing 2534:com.aivision.analyzer/u0a209 (adj 0): stop com.aivision.analyzer due to finished inst

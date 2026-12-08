@@ -1,0 +1,600 @@
+12-08 19:45:23.031 W/UiObject2( 3844): Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@b038; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(799, 2031 - 865, 2097); packageName: com.aivision.analyzer; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: Next analysed frame; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-08 19:45:23.116 W/UiObject2( 3844): Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@b038; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(799, 2031 - 865, 2097); packageName: com.aivision.analyzer; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: Next analysed frame; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-08 19:45:23.189 W/UiObject2( 3844): Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@b038; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(799, 2031 - 865, 2097); packageName: com.aivision.analyzer; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: Next analysed frame; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-08 19:45:23.292 W/UiObject2( 3844): Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@b038; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(799, 2031 - 865, 2097); packageName: com.aivision.analyzer; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: Next analysed frame; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-08 19:45:23.387 W/UiObject2( 3844): Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@b038; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(799, 2031 - 865, 2097); packageName: com.aivision.analyzer; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: Next analysed frame; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-08 19:45:23.447 W/UiObject2( 3844): Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@b038; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(799, 2031 - 865, 2097); packageName: com.aivision.analyzer; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: Next analysed frame; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-08 19:45:23.552 W/UiObject2( 3844): Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@b038; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(799, 2031 - 865, 2097); packageName: com.aivision.analyzer; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: Next analysed frame; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-08 19:45:23.608 W/UiObject2( 3844): Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@b038; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(799, 2031 - 865, 2097); packageName: com.aivision.analyzer; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: Next analysed frame; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-08 19:45:23.636 W/UiObject2( 3844): Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@b038; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(799, 2031 - 865, 2097); packageName: com.aivision.analyzer; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: Next analysed frame; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-08 19:45:23.727 W/UiObject2( 3844): Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@b038; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(799, 2031 - 865, 2097); packageName: com.aivision.analyzer; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: Next analysed frame; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-08 19:45:23.798 W/UiObject2( 3844): Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@b038; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(799, 2031 - 865, 2097); packageName: com.aivision.analyzer; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: Next analysed frame; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-08 19:45:23.905 W/UiObject2( 3844): Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@b038; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(799, 2031 - 865, 2097); packageName: com.aivision.analyzer; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: Next analysed frame; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-08 19:45:23.982 W/UiObject2( 3844): Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@b038; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(799, 2031 - 865, 2097); packageName: com.aivision.analyzer; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: Next analysed frame; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-08 19:45:24.010 I/E2E     ( 3844): screenshot 04-player
+12-08 19:45:24.971 E/CarrierServices( 3509): [193] iez.getFile: File not found.: /data/user/0/com.google.android.apps.messaging/files/httpft_pending (No such file or directory)
+12-08 19:45:24.971 E/CarrierServices( 3509): 	java.io.FileInputStream.open0(Native Method)
+12-08 19:45:24.971 E/CarrierServices( 3509): 	java.io.FileInputStream.open(FileInputStream.java:231)
+12-08 19:45:24.971 E/CarrierServices( 3509): 	java.io.FileInputStream.<init>(FileInputStream.java:165)
+12-08 19:45:24.971 E/CarrierServices( 3509): 	android.app.ContextImpl.openFileInput(ContextImpl.java:560)
+12-08 19:45:24.971 E/CarrierServices( 3509): 	android.content.ContextWrapper.openFileInput(ContextWrapper.java:202)
+12-08 19:45:24.971 E/CarrierServices( 3509): 	iez.getFile(SourceFile:20)
+12-08 19:45:24.971 E/CarrierServices( 3509): 	com.google.android.apps.messaging.rcsmigration.RcsStateProvider.buildRcsState(SourceFile:136)
+12-08 19:45:24.971 E/CarrierServices( 3509): 	com.google.android.apps.messaging.rcsmigration.RcsStateProvider.getRcsState(SourceFile:6)
+12-08 19:45:24.971 E/CarrierServices( 3509): 	com.google.android.ims.rcsmigration.IRcsStateProvider$Stub.dispatchTransaction(SourceFile:10)
+12-08 19:45:24.971 E/CarrierServices( 3509): 	com.google.android.aidl.BaseStub.onTransact(SourceFile:18)
+12-08 19:45:24.971 E/CarrierServices( 3509): 	android.os.Binder.execTransact(Binder.java:731)
+12-08 19:45:25.169 E/AccessibilityInteractionClient( 3844): Duplicate node.
+12-08 19:45:25.190 E/AccessibilityInteractionClient( 3844): Duplicate node.
+12-08 19:45:25.194 W/UiObject2( 3844): Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@ac58; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(706, 121 - 772, 187); packageName: com.aivision.analyzer; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: Box appearance; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-08 19:45:25.426 D/SurfaceFlinger( 1740): duplicate layer name: changing com.aivision.analyzer/com.aivision.analyzer.MainActivity to com.aivision.analyzer/com.aivision.analyzer.MainActivity#1
+12-08 19:45:25.527 E/memtrack( 1898): Couldn't load memtrack module
+12-08 19:45:25.549 E/memtrack( 1898): Couldn't load memtrack module
+12-08 19:45:26.056 I/E2E     ( 3844): screenshot 05-box-settings
+12-08 19:45:26.241 E/CarrierServices( 3509): [193] iez.getFile: File not found.: /data/user/0/com.google.android.apps.messaging/files/httpft_pending (No such file or directory)
+12-08 19:45:26.241 E/CarrierServices( 3509): 	java.io.FileInputStream.open0(Native Method)
+12-08 19:45:26.241 E/CarrierServices( 3509): 	java.io.FileInputStream.open(FileInputStream.java:231)
+12-08 19:45:26.241 E/CarrierServices( 3509): 	java.io.FileInputStream.<init>(FileInputStream.java:165)
+12-08 19:45:26.241 E/CarrierServices( 3509): 	android.app.ContextImpl.openFileInput(ContextImpl.java:560)
+12-08 19:45:26.241 E/CarrierServices( 3509): 	android.content.ContextWrapper.openFileInput(ContextWrapper.java:202)
+12-08 19:45:26.241 E/CarrierServices( 3509): 	iez.getFile(SourceFile:20)
+12-08 19:45:26.241 E/CarrierServices( 3509): 	com.google.android.apps.messaging.rcsmigration.RcsStateProvider.buildRcsState(SourceFile:136)
+12-08 19:45:26.241 E/CarrierServices( 3509): 	com.google.android.apps.messaging.rcsmigration.RcsStateProvider.getRcsState(SourceFile:6)
+12-08 19:45:26.241 E/CarrierServices( 3509): 	com.google.android.ims.rcsmigration.IRcsStateProvider$Stub.dispatchTransaction(SourceFile:10)
+12-08 19:45:26.241 E/CarrierServices( 3509): 	com.google.android.aidl.BaseStub.onTransact(SourceFile:18)
+12-08 19:45:26.241 E/CarrierServices( 3509): 	android.os.Binder.execTransact(Binder.java:731)
+12-08 19:45:27.114 W/SurfaceFlinger( 1740): Attempting to set client state on removed layer: com.aivision.analyzer/com.aivision.analyzer.MainActivity#1
+12-08 19:45:27.114 W/SurfaceFlinger( 1740): Attempting to destroy on removed layer: com.aivision.analyzer/com.aivision.analyzer.MainActivity#1
+12-08 19:45:27.138 W/SurfaceFlinger( 1740): Attempting to set client state on removed layer: Surface(name=39fbb6a com.aivision.analyzer/com.aivision.analyzer.MainActivity)/@0xe456ca4 - animation-leash#0
+12-08 19:45:27.142 W/SurfaceFlinger( 1740): Attempting to destroy on removed layer: Surface(name=39fbb6a com.aivision.analyzer/com.aivision.analyzer.MainActivity)/@0xe456ca4 - animation-leash#0
+12-08 19:45:27.154 E/CarrierServices( 3509): [193] iez.getFile: File not found.: /data/user/0/com.google.android.apps.messaging/files/httpft_pending (No such file or directory)
+12-08 19:45:27.154 E/CarrierServices( 3509): 	java.io.FileInputStream.open0(Native Method)
+12-08 19:45:27.154 E/CarrierServices( 3509): 	java.io.FileInputStream.open(FileInputStream.java:231)
+12-08 19:45:27.154 E/CarrierServices( 3509): 	java.io.FileInputStream.<init>(FileInputStream.java:165)
+12-08 19:45:27.154 E/CarrierServices( 3509): 	android.app.ContextImpl.openFileInput(ContextImpl.java:560)
+12-08 19:45:27.154 E/CarrierServices( 3509): 	android.content.ContextWrapper.openFileInput(ContextWrapper.java:202)
+12-08 19:45:27.154 E/CarrierServices( 3509): 	iez.getFile(SourceFile:20)
+12-08 19:45:27.154 E/CarrierServices( 3509): 	com.google.android.apps.messaging.rcsmigration.RcsStateProvider.buildRcsState(SourceFile:136)
+12-08 19:45:27.154 E/CarrierServices( 3509): 	com.google.android.apps.messaging.rcsmigration.RcsStateProvider.getRcsState(SourceFile:6)
+12-08 19:45:27.154 E/CarrierServices( 3509): 	com.google.android.ims.rcsmigration.IRcsStateProvider$Stub.dispatchTransaction(SourceFile:10)
+12-08 19:45:27.154 E/CarrierServices( 3509): 	com.google.android.aidl.BaseStub.onTransact(SourceFile:18)
+12-08 19:45:27.154 E/CarrierServices( 3509): 	android.os.Binder.execTransact(Binder.java:731)
+12-08 19:45:27.505 E/MS_DownloadManager( 2406): Unsupported Matchstick Download Type: 
+12-08 19:45:27.505 E/MS_DownloadManager( 2406): Failed to get download uri for unsupported Matchstick download type: 
+12-08 19:45:28.071 E/CarrierServices( 3509): [193] iez.getFile: File not found.: /data/user/0/com.google.android.apps.messaging/files/httpft_pending (No such file or directory)
+12-08 19:45:28.071 E/CarrierServices( 3509): 	java.io.FileInputStream.open0(Native Method)
+12-08 19:45:28.071 E/CarrierServices( 3509): 	java.io.FileInputStream.open(FileInputStream.java:231)
+12-08 19:45:28.071 E/CarrierServices( 3509): 	java.io.FileInputStream.<init>(FileInputStream.java:165)
+12-08 19:45:28.071 E/CarrierServices( 3509): 	android.app.ContextImpl.openFileInput(ContextImpl.java:560)
+12-08 19:45:28.071 E/CarrierServices( 3509): 	android.content.ContextWrapper.openFileInput(ContextWrapper.java:202)
+12-08 19:45:28.071 E/CarrierServices( 3509): 	iez.getFile(SourceFile:20)
+12-08 19:45:28.071 E/CarrierServices( 3509): 	com.google.android.apps.messaging.rcsmigration.RcsStateProvider.buildRcsState(SourceFile:136)
+12-08 19:45:28.071 E/CarrierServices( 3509): 	com.google.android.apps.messaging.rcsmigration.RcsStateProvider.getRcsState(SourceFile:6)
+12-08 19:45:28.071 E/CarrierServices( 3509): 	com.google.android.ims.rcsmigration.IRcsStateProvider$Stub.dispatchTransaction(SourceFile:10)
+12-08 19:45:28.071 E/CarrierServices( 3509): 	com.google.android.aidl.BaseStub.onTransact(SourceFile:18)
+12-08 19:45:28.071 E/CarrierServices( 3509): 	android.os.Binder.execTransact(Binder.java:731)
+12-08 19:45:28.086 E/AccessibilityInteractionClient( 3844): Duplicate node.
+12-08 19:45:28.097 E/AccessibilityInteractionClient( 3844): Duplicate node.
+12-08 19:45:28.126 W/UiObject2( 3844): Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@ac96; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(838, 121 - 904, 187); packageName: com.aivision.analyzer; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: Dashboard; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-08 19:45:28.710 E/GmsClient( 2406): unable to connect to service: com.google.android.gms.auth.key.retrieval.service.START on com.google.android.gms
+12-08 19:45:28.979 I/E2E     ( 3844): screenshot 06-dashboard
+12-08 19:45:29.372 E/aoob    ( 2066): Phenotype API error. Event # ccoz@28b197ff, EventCode: 7 [CONTEXT service_id=51 ]
+12-08 19:45:29.372 E/aoob    ( 2066): aonf: 29505: No config packages for log source, or config package not registered
+12-08 19:45:29.372 E/aoob    ( 2066): 	at aooq.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+12-08 19:45:29.372 E/aoob    ( 2066): 	at aoon.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-08 19:45:29.372 E/aoob    ( 2066): 	at aoob.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):91)
+12-08 19:45:29.372 E/aoob    ( 2066): 	at aoob.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):86)
+12-08 19:45:29.372 E/aoob    ( 2066): 	at aabt.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):9)
+12-08 19:45:29.372 E/aoob    ( 2066): 	at bnin.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-08 19:45:29.372 E/aoob    ( 2066): 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+12-08 19:45:29.372 E/aoob    ( 2066): 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+12-08 19:45:29.372 E/aoob    ( 2066): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-08 19:45:29.372 E/aoob    ( 2066): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-08 19:45:29.372 E/aoob    ( 2066): 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-08 19:45:29.372 E/aoob    ( 2066): 	at java.lang.Thread.run(Thread.java:764)
+12-08 19:45:29.372 E/AsyncOperation( 2066): serviceID=51, operation=GetExperimentTokensOperationCall
+12-08 19:45:29.372 E/AsyncOperation( 2066): OperationException[Status{statusCode=No config packages for log source, or config package not registered, resolution=null}]
+12-08 19:45:29.372 E/AsyncOperation( 2066): 	at aoob.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):93)
+12-08 19:45:29.372 E/AsyncOperation( 2066): 	at aoob.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):86)
+12-08 19:45:29.372 E/AsyncOperation( 2066): 	at aabt.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):9)
+12-08 19:45:29.372 E/AsyncOperation( 2066): 	at bnin.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-08 19:45:29.372 E/AsyncOperation( 2066): 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+12-08 19:45:29.372 E/AsyncOperation( 2066): 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+12-08 19:45:29.372 E/AsyncOperation( 2066): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-08 19:45:29.372 E/AsyncOperation( 2066): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-08 19:45:29.372 E/AsyncOperation( 2066): 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-08 19:45:29.372 E/AsyncOperation( 2066): 	at java.lang.Thread.run(Thread.java:764)
+12-08 19:45:29.423 E/CarrierServices( 3509): [56] iez.getFile: File not found.: /data/user/0/com.google.android.apps.messaging/files/httpft_pending (No such file or directory)
+12-08 19:45:29.423 E/CarrierServices( 3509): 	java.io.FileInputStream.open0(Native Method)
+12-08 19:45:29.423 E/CarrierServices( 3509): 	java.io.FileInputStream.open(FileInputStream.java:231)
+12-08 19:45:29.423 E/CarrierServices( 3509): 	java.io.FileInputStream.<init>(FileInputStream.java:165)
+12-08 19:45:29.423 E/CarrierServices( 3509): 	android.app.ContextImpl.openFileInput(ContextImpl.java:560)
+12-08 19:45:29.423 E/CarrierServices( 3509): 	android.content.ContextWrapper.openFileInput(ContextWrapper.java:202)
+12-08 19:45:29.423 E/CarrierServices( 3509): 	iez.getFile(SourceFile:20)
+12-08 19:45:29.423 E/CarrierServices( 3509): 	com.google.android.apps.messaging.rcsmigration.RcsStateProvider.buildRcsState(SourceFile:136)
+12-08 19:45:29.423 E/CarrierServices( 3509): 	com.google.android.apps.messaging.rcsmigration.RcsStateProvider.getRcsState(SourceFile:6)
+12-08 19:45:29.423 E/CarrierServices( 3509): 	com.google.android.ims.rcsmigration.IRcsStateProvider$Stub.dispatchTransaction(SourceFile:10)
+12-08 19:45:29.423 E/CarrierServices( 3509): 	com.google.android.aidl.BaseStub.onTransact(SourceFile:18)
+12-08 19:45:29.423 E/CarrierServices( 3509): 	android.os.Binder.execTransact(Binder.java:731)
+12-08 19:45:29.933 W/UiObject2( 3844): Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@d147; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(343, 1274 - 489, 1329); packageName: com.aivision.analyzer; className: android.widget.TextView; text: Vehicles; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-08 19:45:29.974 I/E2E     ( 3844): screenshot 07-tab-Vehicles
+12-08 19:45:30.238 E/aoob    ( 2066): Phenotype API error. Event # ccoz@a541836c, EventCode: 7 [CONTEXT service_id=51 ]
+12-08 19:45:30.238 E/aoob    ( 2066): aonf: 29505: No config packages for log source, or config package not registered
+12-08 19:45:30.238 E/aoob    ( 2066): 	at aooq.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+12-08 19:45:30.238 E/aoob    ( 2066): 	at aoon.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-08 19:45:30.238 E/aoob    ( 2066): 	at aoob.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):91)
+12-08 19:45:30.238 E/aoob    ( 2066): 	at aoob.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):86)
+12-08 19:45:30.238 E/aoob    ( 2066): 	at aabt.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):9)
+12-08 19:45:30.238 E/aoob    ( 2066): 	at bnin.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-08 19:45:30.238 E/aoob    ( 2066): 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+12-08 19:45:30.238 E/aoob    ( 2066): 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+12-08 19:45:30.238 E/aoob    ( 2066): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-08 19:45:30.238 E/aoob    ( 2066): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-08 19:45:30.238 E/aoob    ( 2066): 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-08 19:45:30.238 E/aoob    ( 2066): 	at java.lang.Thread.run(Thread.java:764)
+12-08 19:45:30.238 E/AsyncOperation( 2066): serviceID=51, operation=GetExperimentTokensOperationCall
+12-08 19:45:30.238 E/AsyncOperation( 2066): OperationException[Status{statusCode=No config packages for log source, or config package not registered, resolution=null}]
+12-08 19:45:30.238 E/AsyncOperation( 2066): 	at aoob.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):93)
+12-08 19:45:30.238 E/AsyncOperation( 2066): 	at aoob.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):86)
+12-08 19:45:30.238 E/AsyncOperation( 2066): 	at aabt.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):9)
+12-08 19:45:30.238 E/AsyncOperation( 2066): 	at bnin.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-08 19:45:30.238 E/AsyncOperation( 2066): 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+12-08 19:45:30.238 E/AsyncOperation( 2066): 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+12-08 19:45:30.238 E/AsyncOperation( 2066): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-08 19:45:30.238 E/AsyncOperation( 2066): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-08 19:45:30.238 E/AsyncOperation( 2066): 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-08 19:45:30.238 E/AsyncOperation( 2066): 	at java.lang.Thread.run(Thread.java:764)
+12-08 19:45:30.513 E/memtrack( 1898): Couldn't load memtrack module
+12-08 19:45:30.521 E/memtrack( 1898): Couldn't load memtrack module
+12-08 19:45:30.528 E/memtrack( 1898): Couldn't load memtrack module
+12-08 19:45:30.542 E/memtrack( 1898): Couldn't load memtrack module
+12-08 19:45:30.546 E/memtrack( 1898): Couldn't load memtrack module
+12-08 19:45:30.994 W/UiObject2( 3844): Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@d1c3; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(584, 1274 - 766, 1329); packageName: com.aivision.analyzer; className: android.widget.TextView; text: Movement; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-08 19:45:31.036 I/E2E     ( 3844): screenshot 07-tab-Movement
+12-08 19:45:31.276 E/memtrack( 1898): Couldn't load memtrack module
+12-08 19:45:32.040 W/UiObject2( 3844): Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@d23f; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(719, 1274 - 924, 1329); packageName: com.aivision.analyzer; className: android.widget.TextView; text: Interactions; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-08 19:45:32.070 I/E2E     ( 3844): screenshot 07-tab-Interactions
+12-08 19:45:32.622 E/cklt    ( 2406): *~*~*~ Channel {0} was not shutdown properly!!! ~*~*~*
+12-08 19:45:32.622 E/cklt    ( 2406):     Make sure to call shutdown()/shutdownNow() and wait until awaitTermination() returns true.
+12-08 19:45:32.622 E/cklt    ( 2406): java.lang.RuntimeException: ManagedChannel allocation site
+12-08 19:45:32.622 E/cklt    ( 2406): 	at ckls.<init>(:com.google.android.gms@202414023@20.24.14 (040800-319035315):3)
+12-08 19:45:32.622 E/cklt    ( 2406): 	at cklt.<init>(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-08 19:45:32.622 E/cklt    ( 2406): 	at ckfk.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):21)
+12-08 19:45:32.622 E/cklt    ( 2406): 	at sjo.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):29)
+12-08 19:45:32.622 E/cklt    ( 2406): 	at sjo.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):31)
+12-08 19:45:32.622 E/cklt    ( 2406): 	at szt.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):479)
+12-08 19:45:32.622 E/cklt    ( 2406): 	at szt.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):553)
+12-08 19:45:32.622 E/cklt    ( 2406): 	at syy.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):141)
+12-08 19:45:32.622 E/cklt    ( 2406): 	at com.google.android.gms.constellation.EventManager.onHandleIntent(:com.google.android.gms@202414023@20.24.14 (040800-319035315):240)
+12-08 19:45:32.622 E/cklt    ( 2406): 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-08 19:45:32.622 E/cklt    ( 2406): 	at qlx.onHandleIntent(:com.google.android.gms@202414023@20.24.14 (040800-319035315):4)
+12-08 19:45:32.622 E/cklt    ( 2406): 	at cuo.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):5)
+12-08 19:45:32.622 E/cklt    ( 2406): 	at cun.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):10)
+12-08 19:45:32.622 E/cklt    ( 2406): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-08 19:45:32.622 E/cklt    ( 2406): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-08 19:45:32.622 E/cklt    ( 2406): 	at java.lang.Thread.run(Thread.java:764)
+12-08 19:45:32.654 E/memtrack( 1898): Couldn't load memtrack module
+12-08 19:45:35.769 I/chatty  ( 5130): uid=50086(com.aivision.analyzer) /system/bin/dex2oat identical 1 line
+12-08 19:45:35.997 E/memtrack( 1898): Couldn't load memtrack module
+12-08 19:45:36.141 I/chatty  ( 5130): uid=50086(com.aivision.analyzer) /system/bin/dex2oat identical 1 line
+12-08 19:45:39.062 W/UiObject2( 3844): Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@cebc; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(154, 1730 - 225, 1785); packageName: com.aivision.analyzer; className: android.widget.TextView; text: PDF; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-08 19:45:41.433 E/memtrack( 1898): Couldn't load memtrack module
+12-08 19:45:41.674 E/CarrierServices( 3509): [336] iez.getFile: File not found.: /data/user/0/com.google.android.apps.messaging/files/httpft_pending (No such file or directory)
+12-08 19:45:41.674 E/CarrierServices( 3509): 	java.io.FileInputStream.open0(Native Method)
+12-08 19:45:41.674 E/CarrierServices( 3509): 	java.io.FileInputStream.open(FileInputStream.java:231)
+12-08 19:45:41.674 E/CarrierServices( 3509): 	java.io.FileInputStream.<init>(FileInputStream.java:165)
+12-08 19:45:41.674 E/CarrierServices( 3509): 	android.app.ContextImpl.openFileInput(ContextImpl.java:560)
+12-08 19:45:41.674 E/CarrierServices( 3509): 	android.content.ContextWrapper.openFileInput(ContextWrapper.java:202)
+12-08 19:45:41.674 E/CarrierServices( 3509): 	iez.getFile(SourceFile:20)
+12-08 19:45:41.674 E/CarrierServices( 3509): 	com.google.android.apps.messaging.rcsmigration.RcsStateProvider.buildRcsState(SourceFile:136)
+12-08 19:45:41.674 E/CarrierServices( 3509): 	com.google.android.apps.messaging.rcsmigration.RcsStateProvider.getRcsState(SourceFile:6)
+12-08 19:45:41.674 E/CarrierServices( 3509): 	com.google.android.ims.rcsmigration.IRcsStateProvider$Stub.dispatchTransaction(SourceFile:10)
+12-08 19:45:41.674 E/CarrierServices( 3509): 	com.google.android.aidl.BaseStub.onTransact(SourceFile:18)
+12-08 19:45:41.674 E/CarrierServices( 3509): 	android.os.Binder.execTransact(Binder.java:731)
+12-08 19:45:42.470 E/CarrierServices( 3509): [336] iez.getFile: File not found.: /data/user/0/com.google.android.apps.messaging/files/httpft_pending (No such file or directory)
+12-08 19:45:42.470 E/CarrierServices( 3509): 	java.io.FileInputStream.open0(Native Method)
+12-08 19:45:42.470 E/CarrierServices( 3509): 	java.io.FileInputStream.open(FileInputStream.java:231)
+12-08 19:45:42.470 E/CarrierServices( 3509): 	java.io.FileInputStream.<init>(FileInputStream.java:165)
+12-08 19:45:42.470 E/CarrierServices( 3509): 	android.app.ContextImpl.openFileInput(ContextImpl.java:560)
+12-08 19:45:42.470 E/CarrierServices( 3509): 	android.content.ContextWrapper.openFileInput(ContextWrapper.java:202)
+12-08 19:45:42.470 E/CarrierServices( 3509): 	iez.getFile(SourceFile:20)
+12-08 19:45:42.470 E/CarrierServices( 3509): 	com.google.android.apps.messaging.rcsmigration.RcsStateProvider.buildRcsState(SourceFile:136)
+12-08 19:45:42.470 E/CarrierServices( 3509): 	com.google.android.apps.messaging.rcsmigration.RcsStateProvider.getRcsState(SourceFile:6)
+12-08 19:45:42.470 E/CarrierServices( 3509): 	com.google.android.ims.rcsmigration.IRcsStateProvider$Stub.dispatchTransaction(SourceFile:10)
+12-08 19:45:42.470 E/CarrierServices( 3509): 	com.google.android.aidl.BaseStub.onTransact(SourceFile:18)
+12-08 19:45:42.470 E/CarrierServices( 3509): 	android.os.Binder.execTransact(Binder.java:731)
+12-08 19:45:43.073 E/memtrack( 1898): Couldn't load memtrack module
+12-08 19:45:43.340 W/UiObject2( 3844): Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@cf19; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(379, 1488 - 453, 1543); packageName: com.aivision.analyzer; className: android.widget.TextView; text: CSV; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-08 19:45:43.741 E/BluetoothAdapter( 2066): Bluetooth binder is null
+12-08 19:45:43.923 E/GooglePlayServicesUtil( 4722): The Google Play services resources were not found. Check your project configuration to ensure that the resources are included.
+12-08 19:45:44.058 W/UiObject2( 3844): Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@cf76; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(607, 1488 - 825, 1543); packageName: com.aivision.analyzer; className: android.widget.TextView; text: Excel (XLSX); error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-08 19:45:44.175 E/PeopleGalProvider( 2406): Gal task threw exception.
+12-08 19:45:44.175 E/PeopleGalProvider( 2406): java.lang.UnsupportedOperationException
+12-08 19:45:44.175 E/PeopleGalProvider( 2406): 	at com.google.android.gms.people.service.galprovider.PeopleGalChimeraProvider.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):22)
+12-08 19:45:44.175 E/PeopleGalProvider( 2406): 	at com.google.android.gms.people.service.galprovider.PeopleGalChimeraProvider.query(:com.google.android.gms@202414023@20.24.14 (040800-319035315):14)
+12-08 19:45:44.175 E/PeopleGalProvider( 2406): 	at qlv.query(:com.google.android.gms@202414023@20.24.14 (040800-319035315):3)
+12-08 19:45:44.175 E/PeopleGalProvider( 2406): 	at android.content.ContentProvider.query(ContentProvider.java:1057)
+12-08 19:45:44.175 E/PeopleGalProvider( 2406): 	at ctk.superQuery(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-08 19:45:44.175 E/PeopleGalProvider( 2406): 	at com.google.android.chimera.ContentProvider.query(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-08 19:45:44.175 E/PeopleGalProvider( 2406): 	at qlv.query(:com.google.android.gms@202414023@20.24.14 (040800-319035315):8)
+12-08 19:45:44.175 E/PeopleGalProvider( 2406): 	at android.content.ContentProvider.query(ContentProvider.java:1149)
+12-08 19:45:44.175 E/PeopleGalProvider( 2406): 	at ctk.superQuery(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+12-08 19:45:44.175 E/PeopleGalProvider( 2406): 	at com.google.android.chimera.ContentProvider.query(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+12-08 19:45:44.175 E/PeopleGalProvider( 2406): 	at ctk.query(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-08 19:45:44.175 E/PeopleGalProvider( 2406): 	at android.content.ContentProvider$Transport.query(ContentProvider.java:241)
+12-08 19:45:44.175 E/PeopleGalProvider( 2406): 	at android.content.ContentResolver.query(ContentResolver.java:802)
+12-08 19:45:44.175 E/PeopleGalProvider( 2406): 	at android.content.ContentResolver.query(ContentResolver.java:752)
+12-08 19:45:44.175 E/PeopleGalProvider( 2406): 	at android.content.ContentResolver.query(ContentResolver.java:710)
+12-08 19:45:44.175 E/PeopleGalProvider( 2406): 	at anvv.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):4)
+12-08 19:45:44.175 E/PeopleGalProvider( 2406): 	at anuy.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-08 19:45:44.175 E/PeopleGalProvider( 2406): 	at aabt.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):9)
+12-08 19:45:44.175 E/PeopleGalProvider( 2406): 	at bnin.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-08 19:45:44.175 E/PeopleGalProvider( 2406): 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+12-08 19:45:44.175 E/PeopleGalProvider( 2406): 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+12-08 19:45:44.175 E/PeopleGalProvider( 2406): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-08 19:45:44.175 E/PeopleGalProvider( 2406): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-08 19:45:44.175 E/PeopleGalProvider( 2406): 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-08 19:45:44.175 E/PeopleGalProvider( 2406): 	at java.lang.Thread.run(Thread.java:764)
+12-08 19:45:44.188 E/ProxyGalProvider( 4722): QueryGalProvider in GmsCore failed.
+12-08 19:45:44.188 E/ProxyGalProvider( 4722): java.util.concurrent.ExecutionException: com.google.android.gms.common.api.ApiException: 102: 
+12-08 19:45:44.188 E/ProxyGalProvider( 4722): 	at com.google.android.gms.tasks.Tasks.zza(Tasks.java:61)
+12-08 19:45:44.188 E/ProxyGalProvider( 4722): 	at com.google.android.gms.tasks.Tasks.await(Tasks.java:33)
+12-08 19:45:44.188 E/ProxyGalProvider( 4722): 	at com.google.android.syncadapters.contacts.ProxyGalProvider.query(ProxyGalProvider.java:84)
+12-08 19:45:44.188 E/ProxyGalProvider( 4722): 	at android.content.ContentProvider.query(ContentProvider.java:1057)
+12-08 19:45:44.188 E/ProxyGalProvider( 4722): 	at android.content.ContentProvider.query(ContentProvider.java:1149)
+12-08 19:45:44.188 E/ProxyGalProvider( 4722): 	at android.content.ContentProvider$Transport.query(ContentProvider.java:241)
+12-08 19:45:44.188 E/ProxyGalProvider( 4722): 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:102)
+12-08 19:45:44.188 E/ProxyGalProvider( 4722): 	at android.os.Binder.execTransact(Binder.java:731)
+12-08 19:45:44.188 E/ProxyGalProvider( 4722): Caused by: com.google.android.gms.common.api.ApiException: 102: 
+12-08 19:45:44.188 E/ProxyGalProvider( 4722): 	at com.google.android.gms.common.api.internal.zzdo.zza(TaskUtil.java:3)
+12-08 19:45:44.188 E/ProxyGalProvider( 4722): 	at com.google.android.gms.people.zzw.zza(GalProviderClient.java:2)
+12-08 19:45:44.188 E/ProxyGalProvider( 4722): 	at com.google.android.gms.people.internal.zzf.onTransact(IPeopleCallbacks.java:77)
+12-08 19:45:44.188 E/ProxyGalProvider( 4722): 	... 1 more
+12-08 19:45:47.121 I/E2E     ( 3844): screenshot 08-report-created
+12-08 19:45:47.296 E/aoob    ( 2066): Phenotype API error. Event # ccoz@4eda6d86, EventCode: 5 [CONTEXT service_id=51 ]
+12-08 19:45:47.296 E/aoob    ( 2066): aonf: 29501: Stale snapshot (change count changed - expected 3  but was 2)
+12-08 19:45:47.296 E/aoob    ( 2066): 	at aooe.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):13)
+12-08 19:45:47.296 E/aoob    ( 2066): 	at aood.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-08 19:45:47.296 E/aoob    ( 2066): 	at aoob.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):91)
+12-08 19:45:47.296 E/aoob    ( 2066): 	at aoob.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):86)
+12-08 19:45:47.296 E/aoob    ( 2066): 	at aabt.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):9)
+12-08 19:45:47.296 E/aoob    ( 2066): 	at bnin.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-08 19:45:47.296 E/aoob    ( 2066): 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+12-08 19:45:47.296 E/aoob    ( 2066): 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+12-08 19:45:47.296 E/aoob    ( 2066): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-08 19:45:47.296 E/aoob    ( 2066): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-08 19:45:47.296 E/aoob    ( 2066): 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-08 19:45:47.296 E/aoob    ( 2066): 	at java.lang.Thread.run(Thread.java:764)
+12-08 19:45:47.296 E/AsyncOperation( 2066): serviceID=51, operation=CommitToConfigurationOperationCall
+12-08 19:45:47.296 E/AsyncOperation( 2066): OperationException[Status{statusCode=Stale snapshot (change count changed - expected 3  but was 2), resolution=null}]
+12-08 19:45:47.296 E/AsyncOperation( 2066): 	at aoob.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):93)
+12-08 19:45:47.296 E/AsyncOperation( 2066): 	at aoob.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):86)
+12-08 19:45:47.296 E/AsyncOperation( 2066): 	at aabt.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):9)
+12-08 19:45:47.296 E/AsyncOperation( 2066): 	at bnin.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-08 19:45:47.296 E/AsyncOperation( 2066): 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+12-08 19:45:47.296 E/AsyncOperation( 2066): 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+12-08 19:45:47.296 E/AsyncOperation( 2066): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-08 19:45:47.296 E/AsyncOperation( 2066): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-08 19:45:47.296 E/AsyncOperation( 2066): 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-08 19:45:47.296 E/AsyncOperation( 2066): 	at java.lang.Thread.run(Thread.java:764)
+12-08 19:45:48.273 E/OMXNodeInstance( 1756): getExtensionIndex(0xead271a0:google.h264.decoder, OMX.google.android.index.enableAndroidNativeBuffers) ERROR: UnsupportedIndex(0x8000101a)
+12-08 19:45:48.296 E/ACodec  ( 3844): [OMX.google.h264.decoder] setPortMode on output to DynamicANWBuffer failed w/ err -1010
+12-08 19:45:48.312 E/OMXNodeInstance( 1756): setConfig(0xead271a0:google.h264.decoder, ConfigPriority(0x6f800002)) ERROR: UnsupportedIndex(0x8000101a)
+12-08 19:45:48.312 E/OMXNodeInstance( 1756): getConfig(0xead271a0:google.h264.decoder, ConfigAndroidVendorExtension(0x6f100004)) ERROR: UnsupportedIndex(0x8000101a)
+12-08 19:45:48.312 E/OMXNodeInstance( 1756): getConfig(0xead271a0:google.h264.decoder, ??(0x7f000003)) ERROR: UnsupportedSetting(0x80001019)
+12-08 19:45:48.325 E/OMXNodeInstance( 1756): getConfig(0xead271a0:google.h264.decoder, ??(0x7f000003)) ERROR: UnsupportedSetting(0x80001019)
+12-08 19:45:48.564 I/chatty  ( 5130): uid=50086(com.aivision.analyzer) Compiler driver identical 10 lines
+12-08 19:45:48.798 E/AccessibilityInteractionClient( 3844): Duplicate node.
+12-08 19:45:48.804 E/AccessibilityInteractionClient( 3844): Duplicate node.
+12-08 19:45:48.813 W/UiObject2( 3844): Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@e298; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(970, 121 - 1036, 187); packageName: com.aivision.analyzer; className: android.view.View; text: null; error: null; maxTextLength: -1; contentDescription: Export video; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-08 19:45:48.842 I/E2E     ( 3844): tap Export
+12-08 19:45:48.929 D/SurfaceFlinger( 1740): duplicate layer name: changing com.aivision.analyzer/com.aivision.analyzer.MainActivity to com.aivision.analyzer/com.aivision.analyzer.MainActivity#1
+12-08 19:45:50.199 W/UiObject2( 3844): Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@190bc; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(770, 1511 - 881, 1566); packageName: com.aivision.analyzer; className: android.widget.TextView; text: Export; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-08 19:45:50.548 E/EGL_emulation( 3844): eglQueryContext 32c0  EGL_BAD_ATTRIBUTE
+12-08 19:45:50.548 E/EGL_emulation( 3844): tid 5691: eglQueryContext(1902): error 0x3004 (EGL_BAD_ATTRIBUTE)
+12-08 19:45:50.623 E/OMXNodeInstance( 1756): getExtensionIndex(0xead26d20:google.h264.decoder, OMX.google.android.index.enableAndroidNativeBuffers) ERROR: UnsupportedIndex(0x8000101a)
+12-08 19:45:50.623 E/ACodec  ( 3844): [OMX.google.h264.decoder] setPortMode on output to DynamicANWBuffer failed w/ err -1010
+12-08 19:45:50.624 E/OMXNodeInstance( 1756): getConfig(0xead26d20:google.h264.decoder, ConfigAndroidVendorExtension(0x6f100004)) ERROR: UnsupportedIndex(0x8000101a)
+12-08 19:45:50.624 E/OMXNodeInstance( 1756): getConfig(0xead26d20:google.h264.decoder, ??(0x7f000003)) ERROR: UnsupportedSetting(0x80001019)
+12-08 19:45:50.653 E/OMXNodeInstance( 1756): getConfig(0xead26d20:google.h264.decoder, ??(0x7f000003)) ERROR: UnsupportedSetting(0x80001019)
+12-08 19:45:50.913 E/netmgr  ( 1847): Failed to open QEMU pipe 'qemud:network': Invalid argument
+12-08 19:45:50.913 E/netmgr  ( 1847): WifiForwarder unable to open QEMU pipe: Invalid argument
+12-08 19:45:51.104 E/OMXNodeInstance( 1756): setConfig(0xead26f00:google.h264.encoder, ConfigPriority(0x6f800002)) ERROR: Undefined(0x80001001)
+12-08 19:45:51.105 E/OMXNodeInstance( 1756): getConfig(0xead26f00:google.h264.encoder, ConfigLatency(0x6f800005)) ERROR: Undefined(0x80001001)
+12-08 19:45:51.105 E/OMXNodeInstance( 1756): getConfig(0xead26f00:google.h264.encoder, ConfigAndroidVendorExtension(0x6f100004)) ERROR: Undefined(0x80001001)
+12-08 19:45:51.117 E/eglCodecCommon( 1756): GoldfishAddressSpaceHostMemoryAllocator: ioctl_ping failed for device_type=5, ret=-1
+12-08 19:45:51.743 V/installed( 1746): DexInv: --- END '/data/app/com.aivision.analyzer-QCnsvINZ-fW18A79RlW6oA==/base.apk' (success) ---
+12-08 19:45:51.776 I/PackageManager.DexOptimizer( 1898): Running dexopt (dexoptNeeded=1) on: /data/app/com.aivision.analyzer.test-SP1SFZrDzi79G57qOpFXYQ==/base.apk pkg=com.aivision.analyzer.test isa=x86_64 dexoptFlags=boot_complete,debuggable,public,enable_hidden_api_checks targetFilter=verify oatDir=/data/app/com.aivision.analyzer.test-SP1SFZrDzi79G57qOpFXYQ==/oat classLoaderContext=PCL[/system/framework/android.test.mock.jar:/system/framework/android.test.runner.jar]
+12-08 19:45:51.776 V/installed( 1746): DexInv: --- BEGIN '/data/app/com.aivision.analyzer.test-SP1SFZrDzi79G57qOpFXYQ==/base.apk' ---
+12-08 19:45:51.908 I/dex2oat ( 5739): /system/bin/dex2oat --input-vdex-fd=-1 --output-vdex-fd=10 --compiler-filter=verify --debuggable --classpath-dir=/data/app/com.aivision.analyzer.test-SP1SFZrDzi79G57qOpFXYQ== --class-loader-context=PCL[/system/framework/android.test.mock.jar:/system/framework/android.test.runner.jar] --generate-mini-debug-info --compact-dex-level=none --compilation-reason=boot
+12-08 19:45:52.685 E/memtrack( 1898): Couldn't load memtrack module
+12-08 19:45:53.012 E/storaged( 1754): getDiskStats failed with result NOT_SUPPORTED and size 0
+12-08 19:45:53.288 V/installed( 1746): DexInv: --- END '/data/app/com.aivision.analyzer.test-SP1SFZrDzi79G57qOpFXYQ==/base.apk' (success) ---
+12-08 19:45:53.753 E/Surface ( 3844): getSlotFromBufferLocked: unknown buffer: 0x0
+12-08 19:45:54.630 I/E2E     ( 3844): screenshot 09-export-done
+12-08 19:45:55.505 I/E2E     ( 3844): tap Close
+12-08 19:45:55.516 W/UiObject2( 3844): Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@1905f; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(783, 1418 - 881, 1473); packageName: com.aivision.analyzer; className: android.widget.TextView; text: Close; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-08 19:45:55.705 W/SurfaceFlinger( 1740): Attempting to set client state on removed layer: com.aivision.analyzer/com.aivision.analyzer.MainActivity#1
+12-08 19:45:55.705 W/SurfaceFlinger( 1740): Attempting to destroy on removed layer: com.aivision.analyzer/com.aivision.analyzer.MainActivity#1
+12-08 19:45:55.714 I/ActivityManager( 1898): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=com.aivision.analyzer.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} from uid 10086
+12-08 19:45:55.957 D/LifecycleMonitor( 3844): Lifecycle status change: com.aivision.analyzer.MainActivity@49455a0 in: PAUSED
+12-08 19:45:55.957 V/ActivityScenario( 3844): Update currentActivityStage to PAUSED, currentActivity=com.aivision.analyzer.MainActivity@49455a0
+12-08 19:45:56.001 I/ActivityManager( 1898): Start proc 5872:com.aivision.analyzer.test/u0a87 for activity com.aivision.analyzer.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity
+12-08 19:45:56.001 E/memtrack( 1898): Couldn't load memtrack module
+12-08 19:45:56.231 E/SurfaceFlinger( 1740): ro.sf.lcd_density must be defined as a build property
+12-08 19:45:56.276 E/EGL_emulation( 3844): eglQueryContext 32c0  EGL_BAD_ATTRIBUTE
+12-08 19:45:56.277 E/EGL_emulation( 3844): tid 5889: eglQueryContext(1902): error 0x3004 (EGL_BAD_ATTRIBUTE)
+12-08 19:45:56.315 E/SurfaceFlinger( 1740): ro.sf.lcd_density must be defined as a build property
+12-08 19:45:56.339 E/eglCodecCommon( 5872): GoldfishAddressSpaceHostMemoryAllocator: ioctl_ping failed for device_type=5, ret=-1
+12-08 19:45:56.357 D/LifecycleMonitor( 3844): Lifecycle status change: com.aivision.analyzer.MainActivity@49455a0 in: STOPPED
+12-08 19:45:56.357 V/ActivityScenario( 3844): Update currentActivityStage to STOPPED, currentActivity=com.aivision.analyzer.MainActivity@49455a0
+12-08 19:45:56.393 E/SurfaceFlinger( 1740): ro.sf.lcd_density must be defined as a build property
+12-08 19:45:56.549 W/SurfaceFlinger( 1740): Attempting to set client state on removed layer: Splash Screen com.aivision.analyzer.test#0
+12-08 19:45:56.549 W/SurfaceFlinger( 1740): Attempting to destroy on removed layer: Splash Screen com.aivision.analyzer.test#0
+12-08 19:45:56.551 D/LifecycleMonitor( 3844): Lifecycle status change: com.aivision.analyzer.MainActivity@49455a0 in: DESTROYED
+12-08 19:45:56.651 E/SurfaceFlinger( 1740): ro.sf.lcd_density must be defined as a build property
+12-08 19:45:56.928 E/OMXNodeInstance( 1756): getConfig(0xead26d20:google.h264.decoder, ConfigAndroidVendorExtension(0x6f100004)) ERROR: UnsupportedIndex(0x8000101a)
+12-08 19:45:57.128 W/SurfaceFlinger( 1740): Attempting to destroy on removed layer: AppWindowToken{af0b8be token=Token{c54f379 ActivityRecord{5ecc840 u0 com.aivision.analyzer.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity t7}}}#0
+12-08 19:45:57.138 E/EntrySyncManager( 2575): Cannot determine account name: drop request
+12-08 19:45:57.138 E/NowController( 2575): Failed to access data from EntryProvider. ExecutionException.
+12-08 19:45:57.138 E/NowController( 2575): java.util.concurrent.ExecutionException: com.google.android.apps.gsa.sidekick.main.h.n: Could not complete scheduled request to refresh entries. ClientErrorCode: 3
+12-08 19:45:57.138 E/NowController( 2575): 	at com.google.common.util.concurrent.d.eA(SourceFile:85)
+12-08 19:45:57.138 E/NowController( 2575): 	at com.google.common.util.concurrent.d.get(SourceFile:23)
+12-08 19:45:57.138 E/NowController( 2575): 	at com.google.common.util.concurrent.l.get(SourceFile:2)
+12-08 19:45:57.138 E/NowController( 2575): 	at com.google.android.apps.gsa.staticplugins.nowstream.b.a.be.cbB(SourceFile:49)
+12-08 19:45:57.138 E/NowController( 2575): 	at com.google.android.apps.gsa.staticplugins.nowstream.b.a.be.cbA(SourceFile:181)
+12-08 19:45:57.138 E/NowController( 2575): 	at com.google.android.apps.gsa.staticplugins.nowstream.b.a.bh.run(Unknown Source:2)
+12-08 19:45:57.138 E/NowController( 2575): 	at com.google.android.apps.gsa.shared.util.concurrent.at.run(SourceFile:4)
+12-08 19:45:57.138 E/NowController( 2575): 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:458)
+12-08 19:45:57.138 E/NowController( 2575): 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+12-08 19:45:57.138 E/NowController( 2575): 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:458)
+12-08 19:45:57.138 E/NowController( 2575): 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+12-08 19:45:57.138 E/NowController( 2575): 	at com.google.android.apps.gsa.shared.util.concurrent.b.g.run(Unknown Source:4)
+12-08 19:45:57.138 E/NowController( 2575): 	at com.google.android.apps.gsa.shared.util.concurrent.b.aw.run(SourceFile:4)
+12-08 19:45:57.138 E/NowController( 2575): 	at com.google.android.apps.gsa.shared.util.concurrent.b.aw.run(SourceFile:4)
+12-08 19:45:57.138 E/NowController( 2575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-08 19:45:57.138 E/NowController( 2575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-08 19:45:57.138 E/NowController( 2575): 	at java.lang.Thread.run(Thread.java:764)
+12-08 19:45:57.138 E/NowController( 2575): 	at com.google.android.apps.gsa.shared.util.concurrent.b.i.run(SourceFile:6)
+12-08 19:45:57.138 E/NowController( 2575): Caused by: com.google.android.apps.gsa.sidekick.main.h.n: Could not complete scheduled request to refresh entries. ClientErrorCode: 3
+12-08 19:45:57.138 E/NowController( 2575): 	at com.google.android.apps.gsa.staticplugins.nowstream.b.a.ar.az(Unknown Source:4)
+12-08 19:45:57.138 E/NowController( 2575): 	at com.google.common.util.concurrent.q.ap(SourceFile:7)
+12-08 19:45:57.138 E/NowController( 2575): 	at com.google.common.util.concurrent.p.run(SourceFile:32)
+12-08 19:45:57.138 E/NowController( 2575): 	at com.google.common.util.concurrent.bt.execute(SourceFile:3)
+12-08 19:45:57.138 E/NowController( 2575): 	at com.google.common.util.concurrent.d.b(SourceFile:275)
+12-08 19:45:57.138 E/NowController( 2575): 	at com.google.common.util.concurrent.d.addListener(SourceFile:135)
+12-08 19:45:57.138 E/NowController( 2575): 	at com.google.common.util.concurrent.p.b(SourceFile:3)
+12-08 19:45:57.138 E/NowController( 2575): 	at com.google.android.apps.gsa.shared.util.concurrent.h.a(SourceFile:16)
+12-08 19:45:57.138 E/NowController( 2575): 	at com.google.android.apps.gsa.shared.util.concurrent.h.a(SourceFile:13)
+12-08 19:45:57.138 E/NowController( 2575): 	at com.google.android.apps.gsa.staticplugins.nowstream.b.a.be.cbB(SourceFile:47)
+12-08 19:45:57.138 E/NowController( 2575): 	... 14 more
+12-08 19:45:57.842 E/ActivityThread( 2575): Failed to find provider info for com.google.android.apps.gsa.testing.ui.audio.recorded
+12-08 19:45:57.857 I/TestRunner( 3844): finished: a_userJourney(com.aivision.analyzer.EndToEndTest)
+12-08 19:45:57.858 I/TestRunner( 3844): started: b_pauseCancelAndResume(com.aivision.analyzer.EndToEndTest)
+12-08 19:45:57.917 E/ModuleIdSetter( 2066): exception when setting module id
+12-08 19:45:57.917 E/ModuleIdSetter( 2066): java.lang.IllegalStateException: Unable to get current module info in ModuleManager created with non-module Context
+12-08 19:45:57.917 E/ModuleIdSetter( 2066): 	at com.google.android.chimera.config.ModuleManager.getCurrentModule(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-08 19:45:57.917 E/ModuleIdSetter( 2066): 	at aewd.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):4)
+12-08 19:45:57.917 E/ModuleIdSetter( 2066): 	at aewg.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):9)
+12-08 19:45:57.917 E/ModuleIdSetter( 2066): 	at aeso.a(Unknown Source:0)
+12-08 19:45:57.917 E/ModuleIdSetter( 2066): 	at rpm.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-08 19:45:57.917 E/ModuleIdSetter( 2066): 	at rlv.c(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+12-08 19:45:57.917 E/ModuleIdSetter( 2066): 	at rlt.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+12-08 19:45:57.917 E/ModuleIdSetter( 2066): 	at rok.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):6)
+12-08 19:45:57.917 E/ModuleIdSetter( 2066): 	at rok.c(:com.google.android.gms@202414023@20.24.14 (040800-319035315):6)
+12-08 19:45:57.917 E/ModuleIdSetter( 2066): 	at rok.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):10)
+12-08 19:45:57.917 E/ModuleIdSetter( 2066): 	at rok.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):17)
+12-08 19:45:57.917 E/ModuleIdSetter( 2066): 	at rok.g(:com.google.android.gms@202414023@20.24.14 (040800-319035315):3)
+12-08 19:45:57.917 E/ModuleIdSetter( 2066): 	at sdr.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-08 19:45:57.917 E/ModuleIdSetter( 2066): 	at scr.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):10)
+12-08 19:45:57.917 E/ModuleIdSetter( 2066): 	at sci.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-08 19:45:57.917 E/ModuleIdSetter( 2066): 	at scl.handleMessage(:com.google.android.gms@202414023@20.24.14 (040800-319035315):28)
+12-08 19:45:57.917 E/ModuleIdSetter( 2066): 	at android.os.Handler.dispatchMessage(Handler.java:106)
+12-08 19:45:57.917 E/ModuleIdSetter( 2066): 	at aekz.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-08 19:45:57.917 E/ModuleIdSetter( 2066): 	at aekz.dispatchMessage(:com.google.android.gms@202414023@20.24.14 (040800-319035315):14)
+12-08 19:45:57.917 E/ModuleIdSetter( 2066): 	at android.os.Looper.loop(Looper.java:193)
+12-08 19:45:57.917 E/ModuleIdSetter( 2066): 	at android.os.HandlerThread.run(HandlerThread.java:65)
+12-08 19:45:57.967 I/ActivityManager( 1898): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10008000 cmp=com.aivision.analyzer/.MainActivity} from uid 10086
+12-08 19:45:58.039 D/LifecycleMonitor( 3844): Lifecycle status change: com.aivision.analyzer.MainActivity@5c72f6 in: PRE_ON_CREATE
+12-08 19:45:58.074 D/LifecycleMonitor( 3844): Lifecycle status change: com.aivision.analyzer.MainActivity@5c72f6 in: CREATED
+12-08 19:45:58.074 V/ActivityScenario( 3844): Update currentActivityStage to CREATED, currentActivity=com.aivision.analyzer.MainActivity@5c72f6
+12-08 19:45:58.079 D/LifecycleMonitor( 3844): Lifecycle status change: com.aivision.analyzer.MainActivity@5c72f6 in: STARTED
+12-08 19:45:58.079 V/ActivityScenario( 3844): Update currentActivityStage to STARTED, currentActivity=com.aivision.analyzer.MainActivity@5c72f6
+12-08 19:45:58.143 D/LifecycleMonitor( 3844): Lifecycle status change: com.aivision.analyzer.MainActivity@5c72f6 in: RESUMED
+12-08 19:45:58.143 V/ActivityScenario( 3844): Update currentActivityStage to RESUMED, currentActivity=com.aivision.analyzer.MainActivity@5c72f6
+12-08 19:45:58.435 I/PlacesLogger( 2066): [PlaceInferenceEngine]: [anon] Changed inference mode: 1 [CONTEXT service_id=253 ]
+12-08 19:45:58.435 I/PlacesLogger( 2066): [PlaceInferenceEngine]: [account#-29786098] Changed inference mode: 1 [CONTEXT service_id=253 ]
+12-08 19:45:58.522 E/PlaceStateUpdater( 2575): Received no places
+12-08 19:45:58.642 I/ActivityManager( 1898): Displayed com.aivision.analyzer/.MainActivity: +544ms (total +2s612ms)
+12-08 19:45:58.746 E/PlaceStateUpdater( 2575): Received no places
+12-08 19:45:59.008 E/BeaconBle( 2066): Missing BluetoothAdapter [CONTEXT service_id=111 ]
+12-08 19:45:59.013 I/PlacesLogger( 2066): [PlaceInferenceEngine]: [anon] Changed inference mode: 1 [CONTEXT service_id=253 ]
+12-08 19:45:59.013 I/PlacesLogger( 2066): [PlaceInferenceEngine]: [account#-29786098] Changed inference mode: 1 [CONTEXT service_id=253 ]
+12-08 19:45:59.018 E/BeaconBle( 2066): Scan couldn't start for Places [CONTEXT service_id=111 ]
+12-08 19:45:59.042 E/FirebaseInstanceId( 3310): Token retrieval failed: INVALID_SENDER
+12-08 19:45:59.087 I/PlacesLogger( 2066): [PlaceInferenceEngine]: Too few candidate results: percentageOfMissingArea 100 [CONTEXT service_id=253 ]
+12-08 19:45:59.137 I/PlacesLogger( 2066): [PlaceInferenceEngine]: [anon] Changed inference mode: 1 [CONTEXT service_id=253 ]
+12-08 19:45:59.137 I/PlacesLogger( 2066): [PlaceInferenceEngine]: [account#-29786098] Changed inference mode: 1 [CONTEXT service_id=253 ]
+12-08 19:45:59.211 E/PlaceStateUpdater( 2575): Received no places
+12-08 19:45:59.233 E/OMXNodeInstance( 1756): getConfig(0xead26c00:google.h264.decoder, ConfigAndroidVendorExtension(0x6f100004)) ERROR: UnsupportedIndex(0x8000101a)
+12-08 19:45:59.292 W/PlacesLogger( 2066): [PlaceInferenceEngine]: Failed to download model weights. Status code: 7 [CONTEXT service_id=253 ]
+12-08 19:46:00.597 E/TaskPersister( 1898): File error accessing recents directory (directory doesn't exist?).
+12-08 19:46:02.504 E/memtrack( 1898): Couldn't load memtrack module
+12-08 19:46:03.182 E/OMXNodeInstance( 1756): getConfig(0xead27380:google.h264.decoder, ConfigAndroidVendorExtension(0x6f100004)) ERROR: UnsupportedIndex(0x8000101a)
+12-08 19:46:03.196 E/memtrack( 1898): Couldn't load memtrack module
+12-08 19:46:03.917 E/memtrack( 1898): Couldn't load memtrack module
+12-08 19:46:08.480 E/memtrack( 1898): Couldn't load memtrack module
+12-08 19:46:08.488 E/memtrack( 1898): Couldn't load memtrack module
+12-08 19:46:14.391 E/memtrack( 1898): Couldn't load memtrack module
+12-08 19:46:14.474 I/ActivityManager( 1898): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=com.aivision.analyzer.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} from uid 10086
+12-08 19:46:14.538 D/LifecycleMonitor( 3844): Lifecycle status change: com.aivision.analyzer.MainActivity@5c72f6 in: PAUSED
+12-08 19:46:14.538 V/ActivityScenario( 3844): Update currentActivityStage to PAUSED, currentActivity=com.aivision.analyzer.MainActivity@5c72f6
+12-08 19:46:14.876 W/SurfaceFlinger( 1740): Attempting to set client state on removed layer: Splash Screen com.aivision.analyzer.test#0
+12-08 19:46:14.876 W/SurfaceFlinger( 1740): Attempting to destroy on removed layer: Splash Screen com.aivision.analyzer.test#0
+12-08 19:46:15.082 E/EntrySyncManager( 2575): Cannot determine account name: drop request
+12-08 19:46:15.082 E/NowController( 2575): Failed to access data from EntryProvider. ExecutionException.
+12-08 19:46:15.082 E/NowController( 2575): java.util.concurrent.ExecutionException: com.google.android.apps.gsa.sidekick.main.h.n: Could not complete scheduled request to refresh entries. ClientErrorCode: 3
+12-08 19:46:15.082 E/NowController( 2575): 	at com.google.common.util.concurrent.d.eA(SourceFile:85)
+12-08 19:46:15.082 E/NowController( 2575): 	at com.google.common.util.concurrent.d.get(SourceFile:23)
+12-08 19:46:15.082 E/NowController( 2575): 	at com.google.common.util.concurrent.l.get(SourceFile:2)
+12-08 19:46:15.082 E/NowController( 2575): 	at com.google.android.apps.gsa.staticplugins.nowstream.b.a.be.cbB(SourceFile:49)
+12-08 19:46:15.082 E/NowController( 2575): 	at com.google.android.apps.gsa.staticplugins.nowstream.b.a.be.cbA(SourceFile:181)
+12-08 19:46:15.082 E/NowController( 2575): 	at com.google.android.apps.gsa.staticplugins.nowstream.b.a.bh.run(Unknown Source:2)
+12-08 19:46:15.082 E/NowController( 2575): 	at com.google.android.apps.gsa.shared.util.concurrent.at.run(SourceFile:4)
+12-08 19:46:15.082 E/NowController( 2575): 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:458)
+12-08 19:46:15.082 E/NowController( 2575): 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+12-08 19:46:15.082 E/NowController( 2575): 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:458)
+12-08 19:46:15.082 E/NowController( 2575): 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+12-08 19:46:15.082 E/NowController( 2575): 	at com.google.android.apps.gsa.shared.util.concurrent.b.g.run(Unknown Source:4)
+12-08 19:46:15.082 E/NowController( 2575): 	at com.google.android.apps.gsa.shared.util.concurrent.b.aw.run(SourceFile:4)
+12-08 19:46:15.082 E/NowController( 2575): 	at com.google.android.apps.gsa.shared.util.concurrent.b.aw.run(SourceFile:4)
+12-08 19:46:15.082 E/NowController( 2575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-08 19:46:15.082 E/NowController( 2575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-08 19:46:15.082 E/NowController( 2575): 	at java.lang.Thread.run(Thread.java:764)
+12-08 19:46:15.082 E/NowController( 2575): 	at com.google.android.apps.gsa.shared.util.concurrent.b.i.run(SourceFile:6)
+12-08 19:46:15.082 E/NowController( 2575): Caused by: com.google.android.apps.gsa.sidekick.main.h.n: Could not complete scheduled request to refresh entries. ClientErrorCode: 3
+12-08 19:46:15.082 E/NowController( 2575): 	at com.google.android.apps.gsa.staticplugins.nowstream.b.a.ar.az(Unknown Source:4)
+12-08 19:46:15.082 E/NowController( 2575): 	at com.google.common.util.concurrent.q.ap(SourceFile:7)
+12-08 19:46:15.082 E/NowController( 2575): 	at com.google.common.util.concurrent.p.run(SourceFile:32)
+12-08 19:46:15.082 E/NowController( 2575): 	at com.google.common.util.concurrent.bt.execute(SourceFile:3)
+12-08 19:46:15.082 E/NowController( 2575): 	at com.google.common.util.concurrent.d.b(SourceFile:275)
+12-08 19:46:15.082 E/NowController( 2575): 	at com.google.common.util.concurrent.d.addListener(SourceFile:135)
+12-08 19:46:15.082 E/NowController( 2575): 	at com.google.common.util.concurrent.p.b(SourceFile:3)
+12-08 19:46:15.082 E/NowController( 2575): 	at com.google.android.apps.gsa.shared.util.concurrent.h.a(SourceFile:16)
+12-08 19:46:15.082 E/NowController( 2575): 	at com.google.android.apps.gsa.shared.util.concurrent.h.a(SourceFile:13)
+12-08 19:46:15.082 E/NowController( 2575): 	at com.google.android.apps.gsa.staticplugins.nowstream.b.a.be.cbB(SourceFile:47)
+12-08 19:46:15.082 E/NowController( 2575): 	... 14 more
+12-08 19:46:15.208 D/LifecycleMonitor( 3844): Lifecycle status change: com.aivision.analyzer.MainActivity@5c72f6 in: STOPPED
+12-08 19:46:15.208 V/ActivityScenario( 3844): Update currentActivityStage to STOPPED, currentActivity=com.aivision.analyzer.MainActivity@5c72f6
+12-08 19:46:15.225 W/SurfaceFlinger( 1740): Attempting to destroy on removed layer: AppWindowToken{84ed272 token=Token{f21537d ActivityRecord{79655d4 u0 com.aivision.analyzer.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity t9}}}#0
+12-08 19:46:15.230 D/LifecycleMonitor( 3844): Lifecycle status change: com.aivision.analyzer.MainActivity@5c72f6 in: DESTROYED
+12-08 19:46:15.292 W/SurfaceFlinger( 1740): Attempting to destroy on removed layer: AppWindowToken{f6b68de token=Token{789d019 ActivityRecord{7eeb360 u0 com.aivision.analyzer/.MainActivity t8}}}#0
+12-08 19:46:15.377 E/EGL_emulation( 3844): eglQueryContext 32c0  EGL_BAD_ATTRIBUTE
+12-08 19:46:15.377 E/EGL_emulation( 3844): tid 6090: eglQueryContext(1902): error 0x3004 (EGL_BAD_ATTRIBUTE)
+12-08 19:46:15.396 E/OMXNodeInstance( 1756): getExtensionIndex(0xead27560:google.h264.decoder, OMX.google.android.index.enableAndroidNativeBuffers) ERROR: UnsupportedIndex(0x8000101a)
+12-08 19:46:15.396 E/ACodec  ( 3844): [OMX.google.h264.decoder] setPortMode on output to DynamicANWBuffer failed w/ err -1010
+12-08 19:46:15.396 E/OMXNodeInstance( 1756): getConfig(0xead27560:google.h264.decoder, ConfigAndroidVendorExtension(0x6f100004)) ERROR: UnsupportedIndex(0x8000101a)
+12-08 19:46:15.398 E/OMXNodeInstance( 1756): getConfig(0xead27560:google.h264.decoder, ??(0x7f000003)) ERROR: UnsupportedSetting(0x80001019)
+12-08 19:46:15.463 E/OMXNodeInstance( 1756): getConfig(0xead27560:google.h264.decoder, ??(0x7f000003)) ERROR: UnsupportedSetting(0x80001019)
+12-08 19:46:15.476 E/ModuleIdSetter( 2066): exception when setting module id
+12-08 19:46:15.476 E/ModuleIdSetter( 2066): java.lang.IllegalStateException: Unable to get current module info in ModuleManager created with non-module Context
+12-08 19:46:15.476 E/ModuleIdSetter( 2066): 	at com.google.android.chimera.config.ModuleManager.getCurrentModule(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-08 19:46:15.476 E/ModuleIdSetter( 2066): 	at aewd.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):4)
+12-08 19:46:15.476 E/ModuleIdSetter( 2066): 	at aewg.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):9)
+12-08 19:46:15.476 E/ModuleIdSetter( 2066): 	at aeso.a(Unknown Source:0)
+12-08 19:46:15.476 E/ModuleIdSetter( 2066): 	at rpm.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-08 19:46:15.476 E/ModuleIdSetter( 2066): 	at rlv.c(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+12-08 19:46:15.476 E/ModuleIdSetter( 2066): 	at rlt.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+12-08 19:46:15.476 E/ModuleIdSetter( 2066): 	at rok.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):6)
+12-08 19:46:15.476 E/ModuleIdSetter( 2066): 	at rok.c(:com.google.android.gms@202414023@20.24.14 (040800-319035315):6)
+12-08 19:46:15.476 E/ModuleIdSetter( 2066): 	at rok.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):10)
+12-08 19:46:15.476 E/ModuleIdSetter( 2066): 	at rok.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):17)
+12-08 19:46:15.476 E/ModuleIdSetter( 2066): 	at rok.g(:com.google.android.gms@202414023@20.24.14 (040800-319035315):3)
+12-08 19:46:15.476 E/ModuleIdSetter( 2066): 	at sdr.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-08 19:46:15.476 E/ModuleIdSetter( 2066): 	at scr.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):10)
+12-08 19:46:15.476 E/ModuleIdSetter( 2066): 	at sci.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-08 19:46:15.476 E/ModuleIdSetter( 2066): 	at scl.handleMessage(:com.google.android.gms@202414023@20.24.14 (040800-319035315):28)
+12-08 19:46:15.476 E/ModuleIdSetter( 2066): 	at android.os.Handler.dispatchMessage(Handler.java:106)
+12-08 19:46:15.476 E/ModuleIdSetter( 2066): 	at aekz.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-08 19:46:15.476 E/ModuleIdSetter( 2066): 	at aekz.dispatchMessage(:com.google.android.gms@202414023@20.24.14 (040800-319035315):14)
+12-08 19:46:15.476 E/ModuleIdSetter( 2066): 	at android.os.Looper.loop(Looper.java:193)
+12-08 19:46:15.476 E/ModuleIdSetter( 2066): 	at android.os.HandlerThread.run(HandlerThread.java:65)
+12-08 19:46:15.898 E/PlaceStateUpdater( 2575): Received no places
+12-08 19:46:15.901 E/ActivityThread( 2575): Failed to find provider info for com.google.android.apps.gsa.testing.ui.audio.recorded
+12-08 19:46:16.000 E/memtrack( 1898): Couldn't load memtrack module
+12-08 19:46:16.122 E/PlaceStateUpdater( 2575): Received no places
+12-08 19:46:16.129 I/PlacesLogger( 2066): [PlaceInferenceEngine]: Too few candidate results: percentageOfMissingArea 100 [CONTEXT service_id=253 ]
+12-08 19:46:16.442 E/OMXNodeInstance( 1756): setConfig(0xead26a20:google.h264.encoder, ConfigPriority(0x6f800002)) ERROR: Undefined(0x80001001)
+12-08 19:46:16.442 E/OMXNodeInstance( 1756): getConfig(0xead26a20:google.h264.encoder, ConfigLatency(0x6f800005)) ERROR: Undefined(0x80001001)
+12-08 19:46:16.442 E/OMXNodeInstance( 1756): getConfig(0xead26a20:google.h264.encoder, ConfigAndroidVendorExtension(0x6f100004)) ERROR: Undefined(0x80001001)
+12-08 19:46:16.542 W/PlacesLogger( 2066): [PlaceInferenceEngine]: Failed to download model weights. Status code: 7 [CONTEXT service_id=253 ]
+12-08 19:46:16.581 I/PlacesLogger( 2066): [PlaceInferenceEngine]: [anon] Changed inference mode: 1 [CONTEXT service_id=253 ]
+12-08 19:46:16.581 I/PlacesLogger( 2066): [PlaceInferenceEngine]: [account#-29786098] Changed inference mode: 1 [CONTEXT service_id=253 ]
+12-08 19:46:16.586 E/BeaconBle( 2066): Missing BluetoothAdapter [CONTEXT service_id=111 ]
+12-08 19:46:16.610 E/BeaconBle( 2066): Scan couldn't start for Places [CONTEXT service_id=111 ]
+12-08 19:46:16.618 I/PlacesLogger( 2066): [PlaceInferenceEngine]: Too few candidate results: percentageOfMissingArea 100 [CONTEXT service_id=253 ]
+12-08 19:46:16.649 I/PlacesLogger( 2066): [PlaceInferenceEngine]: [anon] Changed inference mode: 1 [CONTEXT service_id=253 ]
+12-08 19:46:16.649 I/PlacesLogger( 2066): [PlaceInferenceEngine]: [account#-29786098] Changed inference mode: 1 [CONTEXT service_id=253 ]
+12-08 19:46:16.817 W/PlacesLogger( 2066): [PlaceInferenceEngine]: Failed to download model weights. Status code: 7 [CONTEXT service_id=253 ]
+12-08 19:46:16.874 E/PlaceStateUpdater( 2575): Received no places
+12-08 19:46:16.880 E/PlaceStateUpdater( 2575): Received no places
+12-08 19:46:18.794 E/Surface ( 3844): getSlotFromBufferLocked: unknown buffer: 0x0
+12-08 19:46:18.955 E/OMXNodeInstance( 1756): getConfig(0xead27560:google.h264.decoder, ConfigAndroidVendorExtension(0x6f100004)) ERROR: UnsupportedIndex(0x8000101a)
+12-08 19:46:19.161 I/TestRunner( 3844): finished: b_pauseCancelAndResume(com.aivision.analyzer.EndToEndTest)
+12-08 19:46:19.163 I/TestRunner( 3844): started: c_cameraRecordingAndOtherScreens(com.aivision.analyzer.EndToEndTest)
+12-08 19:46:19.184 E/TaskPersister( 1898): File error accessing recents directory (directory doesn't exist?).
+12-08 19:46:19.205 I/ActivityManager( 1898): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10008000 cmp=com.aivision.analyzer/.MainActivity} from uid 10086
+12-08 19:46:19.452 D/LifecycleMonitor( 3844): Lifecycle status change: com.aivision.analyzer.MainActivity@e8c97c0 in: PRE_ON_CREATE
+12-08 19:46:19.457 D/LifecycleMonitor( 3844): Lifecycle status change: com.aivision.analyzer.MainActivity@e8c97c0 in: CREATED
+12-08 19:46:19.457 V/ActivityScenario( 3844): Update currentActivityStage to CREATED, currentActivity=com.aivision.analyzer.MainActivity@e8c97c0
+12-08 19:46:19.457 D/LifecycleMonitor( 3844): Lifecycle status change: com.aivision.analyzer.MainActivity@e8c97c0 in: STARTED
+12-08 19:46:19.457 V/ActivityScenario( 3844): Update currentActivityStage to STARTED, currentActivity=com.aivision.analyzer.MainActivity@e8c97c0
+12-08 19:46:19.458 D/LifecycleMonitor( 3844): Lifecycle status change: com.aivision.analyzer.MainActivity@e8c97c0 in: RESUMED
+12-08 19:46:19.458 V/ActivityScenario( 3844): Update currentActivityStage to RESUMED, currentActivity=com.aivision.analyzer.MainActivity@e8c97c0
+12-08 19:46:19.699 I/ActivityManager( 1898): Displayed com.aivision.analyzer/.MainActivity: +408ms (total +5s108ms)
+12-08 19:46:19.701 I/E2E     ( 3844): tap AI Model Settings
+12-08 19:46:19.732 W/SurfaceFlinger( 1740): Attempting to set client state on removed layer: Splash Screen com.aivision.analyzer#0
+12-08 19:46:19.732 W/SurfaceFlinger( 1740): Attempting to destroy on removed layer: Splash Screen com.aivision.analyzer#0
+12-08 19:46:20.735 W/UiObject2( 3844): Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@1c9ae; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(132, 1485 - 435, 1540); packageName: com.aivision.analyzer; className: android.widget.TextView; text: AI Model Settings; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-08 19:46:21.411 W/UiObject2( 3844): Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@1d130; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(518, 2030 - 712, 2085); packageName: com.aivision.analyzer; className: android.widget.TextView; text: Benchmark; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-08 19:46:21.568 I/BackgroundDexOptService( 1898): Pinning optimized code {com.aivision.analyzer, com.aivision.analyzer.test, com.google.android.gms}
+12-08 19:46:22.499 I/E2E     ( 3844): screenshot 12-models
+12-08 19:46:23.203 E/memtrack( 1898): Couldn't load memtrack module
+12-08 19:46:23.281 E/TaskPersister( 1898): File error accessing recents directory (directory doesn't exist?).
+12-08 19:46:23.352 I/E2E     ( 3844): tap Application Settings
+12-08 19:46:23.961 W/UiObject2( 3844): Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@1e2de; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(624, 1485 - 969, 1540); packageName: com.aivision.analyzer; className: android.widget.TextView; text: Application Settings; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-08 19:46:24.202 E/memtrack( 1898): Couldn't load memtrack module
+12-08 19:46:24.621 I/E2E     ( 3844): screenshot 13-settings
+12-08 19:46:25.550 I/E2E     ( 3844): tap Reports
+12-08 19:46:26.153 W/UiObject2( 3844): Clicking on non-clickable object: android.view.accessibility.AccessibilityNodeInfo@1fd06; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(729, 1133 - 864, 1188); packageName: com.aivision.analyzer; className: android.widget.TextView; text: Reports; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null]
+12-08 19:46:26.174 I/E2E     ( 3844): screenshot 14-reports
+12-08 19:46:27.112 I/ActivityManager( 1898): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=com.aivision.analyzer.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} from uid 10086
+12-08 19:46:27.132 D/LifecycleMonitor( 3844): Lifecycle status change: com.aivision.analyzer.MainActivity@e8c97c0 in: PAUSED
+12-08 19:46:27.132 V/ActivityScenario( 3844): Update currentActivityStage to PAUSED, currentActivity=com.aivision.analyzer.MainActivity@e8c97c0
+12-08 19:46:27.416 W/SurfaceFlinger( 1740): Attempting to set client state on removed layer: Splash Screen com.aivision.analyzer.test#0
+12-08 19:46:27.416 W/SurfaceFlinger( 1740): Attempting to destroy on removed layer: Splash Screen com.aivision.analyzer.test#0
+12-08 19:46:27.539 E/EntrySyncManager( 2575): Cannot determine account name: drop request
+12-08 19:46:27.539 E/NowController( 2575): Failed to access data from EntryProvider. ExecutionException.
+12-08 19:46:27.539 E/NowController( 2575): java.util.concurrent.ExecutionException: com.google.android.apps.gsa.sidekick.main.h.n: Could not complete scheduled request to refresh entries. ClientErrorCode: 3
+12-08 19:46:27.539 E/NowController( 2575): 	at com.google.common.util.concurrent.d.eA(SourceFile:85)
+12-08 19:46:27.539 E/NowController( 2575): 	at com.google.common.util.concurrent.d.get(SourceFile:23)
+12-08 19:46:27.539 E/NowController( 2575): 	at com.google.common.util.concurrent.l.get(SourceFile:2)
+12-08 19:46:27.539 E/NowController( 2575): 	at com.google.android.apps.gsa.staticplugins.nowstream.b.a.be.cbB(SourceFile:49)
+12-08 19:46:27.539 E/NowController( 2575): 	at com.google.android.apps.gsa.staticplugins.nowstream.b.a.be.cbA(SourceFile:181)
+12-08 19:46:27.539 E/NowController( 2575): 	at com.google.android.apps.gsa.staticplugins.nowstream.b.a.bh.run(Unknown Source:2)
+12-08 19:46:27.539 E/NowController( 2575): 	at com.google.android.apps.gsa.shared.util.concurrent.at.run(SourceFile:4)
+12-08 19:46:27.539 E/NowController( 2575): 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:458)
+12-08 19:46:27.539 E/NowController( 2575): 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+12-08 19:46:27.539 E/NowController( 2575): 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:458)
+12-08 19:46:27.539 E/NowController( 2575): 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+12-08 19:46:27.539 E/NowController( 2575): 	at com.google.android.apps.gsa.shared.util.concurrent.b.g.run(Unknown Source:4)
+12-08 19:46:27.539 E/NowController( 2575): 	at com.google.android.apps.gsa.shared.util.concurrent.b.aw.run(SourceFile:4)
+12-08 19:46:27.539 E/NowController( 2575): 	at com.google.android.apps.gsa.shared.util.concurrent.b.aw.run(SourceFile:4)
+12-08 19:46:27.539 E/NowController( 2575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-08 19:46:27.539 E/NowController( 2575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-08 19:46:27.539 E/NowController( 2575): 	at java.lang.Thread.run(Thread.java:764)
+12-08 19:46:27.539 E/NowController( 2575): 	at com.google.android.apps.gsa.shared.util.concurrent.b.i.run(SourceFile:6)
+12-08 19:46:27.539 E/NowController( 2575): Caused by: com.google.android.apps.gsa.sidekick.main.h.n: Could not complete scheduled request to refresh entries. ClientErrorCode: 3
+12-08 19:46:27.539 E/NowController( 2575): 	at com.google.android.apps.gsa.staticplugins.nowstream.b.a.ar.az(Unknown Source:4)
+12-08 19:46:27.539 E/NowController( 2575): 	at com.google.common.util.concurrent.q.ap(SourceFile:7)
+12-08 19:46:27.539 E/NowController( 2575): 	at com.google.common.util.concurrent.p.run(SourceFile:32)
+12-08 19:46:27.539 E/NowController( 2575): 	at com.google.common.util.concurrent.bt.execute(SourceFile:3)
+12-08 19:46:27.539 E/NowController( 2575): 	at com.google.common.util.concurrent.d.b(SourceFile:275)
+12-08 19:46:27.539 E/NowController( 2575): 	at com.google.common.util.concurrent.d.addListener(SourceFile:135)
+12-08 19:46:27.539 E/NowController( 2575): 	at com.google.common.util.concurrent.p.b(SourceFile:3)
+12-08 19:46:27.539 E/NowController( 2575): 	at com.google.android.apps.gsa.shared.util.concurrent.h.a(SourceFile:16)
+12-08 19:46:27.539 E/NowController( 2575): 	at com.google.android.apps.gsa.shared.util.concurrent.h.a(SourceFile:13)
+12-08 19:46:27.539 E/NowController( 2575): 	at com.google.android.apps.gsa.staticplugins.nowstream.b.a.be.cbB(SourceFile:47)
+12-08 19:46:27.539 E/NowController( 2575): 	... 14 more
+12-08 19:46:27.750 W/SurfaceFlinger( 1740): Attempting to destroy on removed layer: AppWindowToken{4dcacc6 token=Token{93792a1 ActivityRecord{7574b08 u0 com.aivision.analyzer.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity t11}}}#0
+12-08 19:46:27.756 D/LifecycleMonitor( 3844): Lifecycle status change: com.aivision.analyzer.MainActivity@e8c97c0 in: STOPPED
+12-08 19:46:27.942 V/ActivityScenario( 3844): Update currentActivityStage to STOPPED, currentActivity=com.aivision.analyzer.MainActivity@e8c97c0
+12-08 19:46:27.945 D/LifecycleMonitor( 3844): Lifecycle status change: com.aivision.analyzer.MainActivity@e8c97c0 in: DESTROYED
+12-08 19:46:27.946 I/TestRunner( 3844): finished: c_cameraRecordingAndOtherScreens(com.aivision.analyzer.EndToEndTest)
+12-08 19:46:27.948 I/TestRunner( 3844): run finished: 3 tests, 0 failed, 0 ignored
+12-08 19:46:27.960 I/ActivityManager( 1898): Force stopping com.aivision.analyzer appid=10086 user=0: finished inst
+12-08 19:46:27.961 I/ActivityManager( 1898): Killing 3844:com.aivision.analyzer/u0a86 (adj 0): stop com.aivision.analyzer
+12-08 19:46:27.966 W/SurfaceFlinger( 1740): Attempting to destroy on removed layer: AppWindowToken{6b54092 token=Token{9c2261d ActivityRecord{24ef4 u0 com.aivision.analyzer/.MainActivity t10}}}#0
+12-08 19:46:28.077 D/AndroidRuntime( 3821): Shutting down VM
+12-08 19:46:28.218 E/ActivityThread( 2575): Failed to find provider info for com.google.android.apps.gsa.testing.ui.audio.recorded
+12-08 19:46:28.311 I/PlacesLogger( 2066): [PlaceInferenceEngine]: Too few candidate results: percentageOfMissingArea 100 [CONTEXT service_id=253 ]

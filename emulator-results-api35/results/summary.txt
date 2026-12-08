@@ -1,0 +1,8 @@
+sdk=35
+processingMs=28216
+Summary(people=2, vehicles=0, byCategory={PERSON=2}, heavyVehicles=0, moved=2, stationary=0, uncertain=0, averageConfidence=0.81087536, confidenceByCategory={PERSON=0.81087536}, observations=124, maxPeopleAtOnce=2, maxVehiclesAtOnce=0, shortTracksIgnored=0, unreliableCameraFrames=0)
+PERSON #001 frames=66 MOVED {WALKING=60}
+PERSON #002 frames=58 MOVED {WALKING=52}
+InteractionEntity(interactionId=1, analysisId=1, personTrackId1=1, personTrackId2=2, interactionType=REMAINING_NEAR, confidence=0.88883334, startTimestamp=1000, endTimestamp=5666, userConfirmed=false, note=, heart=false)
+InteractionEntity(interactionId=2, analysisId=1, personTrackId1=1, personTrackId2=2, interactionType=APPROACHING, confidence=0.32938096, startTimestamp=1583, endTimestamp=2500, userConfirmed=false, note=, heart=false)
+InteractionEntity(interactionId=3, analysisId=1, personTrackId1=1, personTrackId2=2, interactionType=WALKING_TOGETHER, confidence=0.75, startTimestamp=2666, endTimestamp=5666, userConfirmed=false, note=, heart=false)

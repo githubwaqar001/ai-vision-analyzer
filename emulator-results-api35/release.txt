@@ -1,0 +1,2 @@
+benchmark: text="CPU 27 ms/frame, NNAPI 27 ms/frame. NNAPI is not faster here, so CPU is used."
+12-08 19:47:37.784 I/LiveDetection( 5242): First live frame processed in 898 ms

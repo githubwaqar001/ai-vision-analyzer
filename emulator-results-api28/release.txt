@@ -1,0 +1,1 @@
+benchmark: text="CPU 30 ms/frame, NNAPI 29 ms/frame. NNAPI is not faster here, so CPU is used."

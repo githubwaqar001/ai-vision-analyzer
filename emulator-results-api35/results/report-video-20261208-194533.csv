@@ -1,0 +1,49 @@
+﻿Summary
+Item,Value
+Video filename,video.mp4
+Resolution,640x360
+Video duration,00:06.5
+Analysis date,2026-12-08 19:44
+Status,Completed
+Processing duration,00:28.2
+Model,"YOLOX-Tiny int8 (balanced), YOLOX 0.1.1rc0 (COCO), int8 quantised"
+Settings,"input 416px, confidence 40%, every frame, camera compensation on, pose on"
+Frames decoded,78
+Frames analysed,78
+Frames skipped by speed setting,0
+Frames that failed,0
+Average detection confidence,81.1%
+
+Object counts
+Measure,Count
+Unique people tracks,2
+Unique vehicle tracks,0
+Heavy vehicles (bus + truck),0
+Most people in one frame,2
+Most vehicles in one frame,0
+Short tracks not counted,0
+
+Classification
+Category,Tracks,Average confidence
+Person,2,81.1%
+
+Movement
+Measure,Count
+Tracks that moved,2
+Tracks that stayed stationary,0
+Tracks with uncertain movement,0
+Frames where camera motion was unknown,0
+
+People tracks
+Group,ID,Category,First frame,Last frame,First seen,Last seen,Observations,Avg confidence,Max confidence,Movement,Main direction,Activities,Relative path (frame widths)
+PERSON,1,Person,9,74,00:00.7,00:06.1,66,76.7%,89.8%,Moved,Up-left,Walking,1.15
+PERSON,2,Person,11,68,00:00.9,00:05.6,58,86.1%,92.9%,Moved,Left,Walking,0.72
+
+Vehicle tracks
+Group,ID,Category,First frame,Last frame,First seen,Last seen,Observations,Avg confidence,Max confidence,Movement,Main direction,Activities,Relative path (frame widths)
+
+Interactions
+Person A,Person B,Type,Confidence,Start,End,Confirmed by user,Note
+1,2,Remaining near,88.9%,00:01.0,00:05.6,no,
+1,2,Approaching each other,32.9%,00:01.5,00:02.5,no,
+1,2,Walking together,75.0%,00:02.6,00:05.6,no,
