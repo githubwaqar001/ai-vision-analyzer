@@ -7,10 +7,12 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Assessment
 import androidx.compose.material.icons.filled.FileUpload
@@ -105,7 +107,8 @@ fun HomeScreen(nav: NavHostController) {
             }
             Button(onClick = { chooser = Chooser.NEW }, modifier = Modifier.fillMaxWidth().height(64.dp)) {
                 Icon(Icons.Default.PlayArrow, null)
-                Text("  Start New Analysis", style = MaterialTheme.typography.titleMedium)
+                Spacer(Modifier.width(8.dp))
+                Text("Start New Analysis", style = MaterialTheme.typography.titleMedium)
             }
             Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                 Tile(Icons.Default.Videocam, "Live Camera Detection", Modifier.weight(1f)) { nav.navigate(Routes.camera(false)) }

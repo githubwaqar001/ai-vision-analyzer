@@ -10,10 +10,20 @@ status=0
 adb logcat -c
 adb install -r app/build/outputs/apk/debug/app-x86_64-debug.apk || exit 1
 adb install -r app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk || exit 1
-adb shell am instrument -w "$PKG.test/androidx.test.runner.AndroidJUnitRunner" 2>&1 | tee "$OUT/instrumentation.txt"
-grep -q "^OK (" "$OUT/instrumentation.txt" || status=1
-adb exec-out run-as "$PKG" tar c -C files results | tar x -C "$OUT" || echo "no result files"
-adb logcat -d -v time | grep -E "AndroidRuntime|FATAL|AnalysisController|Inference|LiveDetection|TestRunner| E " | tail -400 > "$OUT/logcat-debug.txt"
+# The log is streamed and every step has a time limit, so that a stall still leaves evidence behind.
+adb logcat -v time > "$OUT/logcat-full.txt" &
+logger=$!
+timeout 900 adb shell am instrument -w -e timeout_msec 420000 "$PKG.test/androidx.test.runner.AndroidJUnitRunner" 2>&1 |
+  tee "$OUT/instrumentation.txt"
+if ! grep -q "^OK (" "$OUT/instrumentation.txt"; then
+  status=1
+  adb exec-out screencap -p > "$OUT/at-failure.png"
+fi
+kill "$logger" 2>/dev/null
+grep -E "E2E|AndroidRuntime|FATAL|AnalysisController|Inference|LiveDetection|TestRunner|ANR in|aivision| E/" \
+  "$OUT/logcat-full.txt" | tail -600 > "$OUT/logcat-debug.txt"
+rm "$OUT/logcat-full.txt"
+timeout 120 adb exec-out run-as "$PKG" tar c -C files results | tar x -C "$OUT" || echo "no result files"
 
 # Release build: code shrinking can break native libraries, so run both of them once.
 adb uninstall "$PKG.test" >/dev/null; adb uninstall "$PKG" >/dev/null

@@ -9,6 +9,7 @@ import android.media.MediaMetadataRetriever
 import android.net.Uri
 import android.os.Build
 import android.os.SystemClock
+import android.util.Log
 import androidx.test.core.app.ActivityScenario
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
@@ -64,7 +65,13 @@ class EndToEndTest {
         device.executeShellCommand("wm dismiss-keyguard")
     }
 
+    /** Marks progress in the log, so that a stall can be located. */
+    private fun step(what: String) {
+        Log.i("E2E", what)
+    }
+
     private fun screenshot(name: String) {
+        step("screenshot $name")
         SystemClock.sleep(700)
         val bitmap = instrumentation.uiAutomation.takeScreenshot() ?: return
         File(results, "$name.png").outputStream().use { bitmap.compress(Bitmap.CompressFormat.PNG, 90, it) }
@@ -80,7 +87,10 @@ class EndToEndTest {
         return found!!
     }
 
-    private fun tap(text: String) = find(By.text(text)).click()
+    private fun tap(text: String) {
+        step("tap $text")
+        find(By.text(text)).click()
+    }
 
     /** Scrolls the current screen until [text] is visible. */
     private fun scrollTo(text: String): UiObject2 {

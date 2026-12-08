@@ -43,12 +43,15 @@ class AnalysisService : LifecycleService() {
     private fun start(analysisId: Long) {
         if (job?.isActive == true) return
         createChannel()
-        val type = when {
-            Build.VERSION.SDK_INT >= 35 -> ServiceInfo.FOREGROUND_SERVICE_TYPE_MEDIA_PROCESSING
-            Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q -> ServiceInfo.FOREGROUND_SERVICE_TYPE_DATA_SYNC
-            else -> 0
+        // Not ServiceCompat: it silently drops the media-processing type added in Android 15, which then crashes.
+        val first = notification(controller.state.value)
+        when {
+            Build.VERSION.SDK_INT >= 35 ->
+                startForeground(NOTIFICATION_ID, first, ServiceInfo.FOREGROUND_SERVICE_TYPE_MEDIA_PROCESSING)
+            Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q ->
+                startForeground(NOTIFICATION_ID, first, ServiceInfo.FOREGROUND_SERVICE_TYPE_DATA_SYNC)
+            else -> startForeground(NOTIFICATION_ID, first)
         }
-        ServiceCompat.startForeground(this, NOTIFICATION_ID, notification(controller.state.value), type)
         val wakeLock = getSystemService(PowerManager::class.java)
             .newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "aivision:analysis")
         wakeLock.acquire(6 * 60 * 60 * 1000L)
